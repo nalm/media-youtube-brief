@@ -4,9 +4,8 @@ import "./globals.css";
 import { listDates } from "@/lib/data";
 
 export const metadata: Metadata = {
-  // 배포 도메인이 정해지면 Vercel 환경변수 NEXT_PUBLIC_SITE_URL에 넣으면 OG 이미지 주소가 절대경로로 바뀝니다.
   metadataBase: new URL(
-    process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000",
+    process.env.NEXT_PUBLIC_SITE_URL ?? "https://media-youtube-brief.vercel.app",
   ),
   title: "언론사 유튜브 비교 브리프",
   description:
