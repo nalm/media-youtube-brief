@@ -3,8 +3,9 @@ import React from "react";
 /** 브리프 본문용 최소 마크다운 렌더러: 제목(#, ##), 목록(-), 문단, 링크, 굵게만 지원 */
 function renderInline(text: string, keyPrefix: string): React.ReactNode[] {
   const nodes: React.ReactNode[] = [];
-  // [label](url) 또는 **bold** 를 순서대로 분리. 라벨 안의 대괄호는 마지막 ]( 앞에서 끊는다.
-  const re = /\[([^\]]*(?:\][^\]]*)*)\]\((https?:[^)\s]+)\)|\*\*([^*]+)\*\*/g;
+  // [label](url) 또는 **bold** 를 순서대로 분리. 라벨 안의 [..] 한 겹은 허용하되,
+  // "[채널] [제목](url)"에서 채널 대괄호가 링크 라벨로 먹히지 않게 한다.
+  const re = /\[((?:[^\[\]]|\[[^\]]*\])*)\]\((https?:[^)\s]+)\)|\*\*([^*]+)\*\*/g;
   let last = 0;
   let m: RegExpExecArray | null;
   let i = 0;
