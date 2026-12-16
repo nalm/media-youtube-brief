@@ -12,7 +12,16 @@ export default function TrendsPage() {
   const days = getTrendDays();
   return (
     <>
+      <p className="doc-kicker">Trend Report · 기간 비교</p>
       <h1>채널별 추이</h1>
+      <p className="dateline">
+        <span>
+          <b>중심 지표</b>상위권 점유 · 최다 조회
+        </span>
+        <span>
+          <b>보조 지표</b>업로드 구성 · 구독자
+        </span>
+      </p>
       <p className="window">
         중심 지표는 상위권 점유(전체 상위 10편 중 채널별 편수)와 최다
         조회입니다. 업로드 구성과 구독자는 보조 지표로 함께 보여 드립니다.

@@ -101,14 +101,13 @@ export default function VideoList({ videos }: { videos: VideoRow[] }) {
               <a href={v.url} target="_blank" rel="noopener noreferrer">
                 {v.title}
               </a>
-              <span className="muted">
-                {" "}
-                · {v.channel} · {v.format} · 조회{" "}
-                {fmtViews(v.views, v.views_exact_flag)}
-                {v.comments !== null && v.comments !== undefined
-                  ? ` · 댓글 ${v.comments.toLocaleString("ko-KR")}개`
-                  : ""}
-              </span>
+            </span>
+            <span className="video-meta">
+              [{v.channel}] · {v.format} · 조회{" "}
+              {fmtViews(v.views, v.views_exact_flag)}
+              {v.comments !== null && v.comments !== undefined
+                ? ` · 댓글 ${v.comments.toLocaleString("ko-KR")}개`
+                : ""}
             </span>
           </li>
         ))}

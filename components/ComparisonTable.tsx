@@ -12,10 +12,10 @@ export default function ComparisonTable({ snapshot }: { snapshot: Snapshot }) {
         <thead>
           <tr>
             <th>채널</th>
-            <th>구독자</th>
-            <th>업로드 (일반/쇼츠/라이브)</th>
+            <th className="num">구독자</th>
+            <th className="num">업로드 (일반/쇼츠/라이브)</th>
             <th>최다 조회 영상</th>
-            <th>슈퍼챗 최근 7일</th>
+            <th className="num">슈퍼챗 최근 7일</th>
           </tr>
         </thead>
         <tbody>
@@ -31,8 +31,8 @@ export default function ComparisonTable({ snapshot }: { snapshot: Snapshot }) {
                   />
                   {ch.name}
                 </td>
-                <td>{fmtMan(ch.subscribers)}</td>
-                <td>
+                <td className="num">{fmtMan(ch.subscribers)}</td>
+                <td className="num">
                   {ch.total}
                   {minimum ? "+" : ""}건 ({ch.counts["일반"] ?? 0}/
                   {ch.counts["쇼츠"] ?? 0}/{ch.counts["라이브"] ?? 0})
@@ -52,7 +52,7 @@ export default function ComparisonTable({ snapshot }: { snapshot: Snapshot }) {
                     "확인 불가"
                   )}
                 </td>
-                <td>{playboardText(ch)}</td>
+                <td className="num">{playboardText(ch)}</td>
               </tr>
             );
           })}

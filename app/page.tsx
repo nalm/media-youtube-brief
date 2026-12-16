@@ -28,10 +28,21 @@ export default function HomePage() {
 
   return (
     <>
+      <p className="doc-kicker">Daily Briefing · 최신 회차</p>
       <h1>언론사 유튜브 비교 브리프 — {fmtDateKo(latestDate)}</h1>
-      <p className="window">
-        집계 창 {snapshot.window_start} ~ {snapshot.window_end} KST (
-        {snapshot.window_hours}시간) · {snapshot.collected_at} 수집
+      <p className="dateline">
+        <span>
+          <b>집계 창</b>
+          {snapshot.window_start} ~ {snapshot.window_end} KST (
+          {snapshot.window_hours}시간)
+        </span>
+        <span>
+          <b>수집</b>
+          {snapshot.collected_at}
+        </span>
+        <span>
+          <b>비교 대상</b>오마이TV · 신문사 공식 채널 7곳
+        </span>
       </p>
 
       {brief ? (
@@ -45,19 +56,33 @@ export default function HomePage() {
         {top5.map((v, i) => (
           <li key={v.video_id}>
             <span className="rank">{i + 1}</span>
-            <span
-              className="dot"
-              style={{ background: channelColor(v.channel) }}
-            />
-            <a href={v.url} target="_blank" rel="noopener noreferrer">
-              {v.title}
-            </a>
-            <div className="stats">
-              {v.channel} · {v.format} · 조회{" "}
-              {fmtViews(v.views, v.views_exact_flag)}
-              {v.comments !== null && v.comments !== undefined
-                ? ` · 댓글 ${v.comments.toLocaleString("ko-KR")}개`
-                : " · 댓글 확인 불가"}
+            <div>
+              <div className="top-title">
+                <a href={v.url} target="_blank" rel="noopener noreferrer">
+                  {v.title}
+                </a>
+              </div>
+              <div className="channel-line">
+                <span
+                  className="dot"
+                  style={{ background: channelColor(v.channel) }}
+                />
+                [{v.channel}] · {v.format}
+              </div>
+            </div>
+            <div className="metrics">
+              <div className="metric">
+                <b>{fmtViews(v.views, v.views_exact_flag)}</b>
+                <span>조회</span>
+              </div>
+              <div className="metric">
+                <b>
+                  {v.comments !== null && v.comments !== undefined
+                    ? `${v.comments.toLocaleString("ko-KR")}개`
+                    : "확인 불가"}
+                </b>
+                <span>댓글</span>
+              </div>
             </div>
           </li>
         ))}
@@ -65,14 +90,18 @@ export default function HomePage() {
 
       <h2>채널 비교</h2>
       <ComparisonTable snapshot={snapshot} />
-      <p>
+      <figure className="brief-figure">
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
           className="brief-image"
           src={`/brief-${latestDate}.png`}
           alt={`${latestDate} 채널 비교표`}
         />
-      </p>
+        <figcaption>
+          <b>표</b>
+          {fmtDateKo(latestDate)} 채널 비교표
+        </figcaption>
+      </figure>
 
       <h2>추이 요약</h2>
       {dates.length < 2 ? (
@@ -94,7 +123,10 @@ export default function HomePage() {
       <ul className="archive">
         {dates.map((d) => (
           <li key={d}>
-            <Link href={`/brief/${d}`}>{fmtDateKo(d)} 브리프</Link>
+            <Link href={`/brief/${d}`}>
+              <span>{fmtDateKo(d)} 브리프</span>
+              <span className="go">열람 →</span>
+            </Link>
           </li>
         ))}
       </ul>

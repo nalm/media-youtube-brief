@@ -35,11 +35,33 @@ export default function RootLayout({
   const latest = listDates()[0];
   return (
     <html lang="ko">
+      <head>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link
+          rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossOrigin="anonymous"
+        />
+        <link
+          href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@600;700;900&display=swap"
+          rel="stylesheet"
+        />
+      </head>
       <body>
+        <div className="sheet">
         <header className="site-header">
+          <div className="masthead-kicker">
+            <span>Media YouTube Brief</span>
+            <span>평일 아침 발행</span>
+            <span>오마이TV · 신문사 7곳</span>
+          </div>
           <Link href="/" className="site-title">
             언론사 유튜브 비교 브리프
           </Link>
+          <p className="masthead-sub">
+            오마이TV와 신문사 공식 유튜브 채널의 업로드와 반응을 날짜별로
+            비교합니다
+          </p>
           <nav>
             <Link href="/">최신 브리프</Link>
             {latest && <Link href={`/brief/${latest}`}>날짜별 보기</Link>}
@@ -48,6 +70,10 @@ export default function RootLayout({
         </header>
         <main>{children}</main>
         <footer className="site-footer">
+          <div className="colophon">
+            <span>언론사 유튜브 비교 브리프</span>
+            <span>집계 기준과 한계</span>
+          </div>
           <p>
             평일 09:00(KST) 집계입니다. 월요일은 금요일 09:00부터 72시간, 그
             외 평일은 전날 09:00부터 24시간 창을 봅니다. 조회수는 수집 시점
@@ -57,6 +83,7 @@ export default function RootLayout({
             못한 값은 "확인 불가"로 적습니다.
           </p>
         </footer>
+        </div>
       </body>
     </html>
   );

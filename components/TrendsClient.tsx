@@ -36,7 +36,7 @@ function LineChart({
   const y = (v: number) => PAD.t + (1 - v / max) * (H - PAD.t - PAD.b);
 
   return (
-    <div>
+    <div className="chart-frame">
       <svg
         viewBox={`0 0 ${W} ${H}`}
         className="chart"
@@ -50,9 +50,9 @@ function LineChart({
               x2={W - PAD.r}
               y1={y(max * r)}
               y2={y(max * r)}
-              stroke="#dee2e6"
+              stroke="#ddd5bf"
             />
-            <text x={PAD.l - 6} y={y(max * r) + 4} textAnchor="end" fontSize="11" fill="#868e96">
+            <text x={PAD.l - 6} y={y(max * r) + 4} textAnchor="end" fontSize="11" fill="#7d7663">
               {formatValue(max * r)}
             </text>
           </g>
@@ -81,11 +81,11 @@ function LineChart({
             </g>
           );
         })}
-        <text x={PAD.l} y={H - 6} fontSize="11" fill="#868e96">
+        <text x={PAD.l} y={H - 6} fontSize="11" fill="#7d7663">
           {days[0]?.date}
         </text>
         {days.length > 1 && (
-          <text x={W - PAD.r} y={H - 6} fontSize="11" fill="#868e96" textAnchor="end">
+          <text x={W - PAD.r} y={H - 6} fontSize="11" fill="#7d7663" textAnchor="end">
             {days[days.length - 1].date}
           </text>
         )}
@@ -163,11 +163,11 @@ export default function TrendsClient({ days }: { days: TrendDay[] }) {
           <thead>
             <tr>
               <th>채널</th>
-              <th>구독자</th>
-              <th>업로드 하루 평균</th>
-              <th>구성 (일반/쇼츠/라이브)</th>
-              <th>상위 10 점유</th>
-              <th>최다 조회</th>
+              <th className="num">구독자</th>
+              <th className="num">업로드 하루 평균</th>
+              <th className="num">구성 (일반/쇼츠/라이브)</th>
+              <th className="num">상위 10 점유</th>
+              <th className="num">최다 조회</th>
             </tr>
           </thead>
           <tbody>
@@ -177,14 +177,14 @@ export default function TrendsClient({ days }: { days: TrendDay[] }) {
                   <span className="dot" style={{ background: channelColor(c.name) }} />
                   {c.name}
                 </td>
-                <td>{fmtMan(c.subscribers)}</td>
-                <td>{c.uploadsPerDay}건</td>
-                <td>
+                <td className="num">{fmtMan(c.subscribers)}</td>
+                <td className="num">{c.uploadsPerDay}건</td>
+                <td className="num">
                   {c.counts["일반"] ?? 0}/{c.counts["쇼츠"] ?? 0}/
                   {c.counts["라이브"] ?? 0}
                 </td>
-                <td>{c.top10}편</td>
-                <td>{fmtMan(c.maxViews)}</td>
+                <td className="num">{c.top10}편</td>
+                <td className="num">{fmtMan(c.maxViews)}</td>
               </tr>
             ))}
           </tbody>

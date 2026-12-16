@@ -66,15 +66,29 @@ export default async function BriefPage({
 
   return (
     <>
+      <p className="doc-kicker">Daily Briefing · 날짜별 기록</p>
       <h1>{fmtDateKo(date)} 브리프</h1>
-      <p className="window">
-        집계 창 {snapshot.window_start} ~ {snapshot.window_end} KST (
-        {snapshot.window_hours}시간) · {snapshot.collected_at} 수집
+      <p className="dateline">
+        <span>
+          <b>집계 창</b>
+          {snapshot.window_start} ~ {snapshot.window_end} KST (
+          {snapshot.window_hours}시간)
+        </span>
+        <span>
+          <b>수집</b>
+          {snapshot.collected_at}
+        </span>
+        <span>
+          <b>비교 대상</b>오마이TV · 신문사 공식 채널 7곳
+        </span>
       </p>
-      <p className="muted">
-        {older && <Link href={`/brief/${older}`}>← 이전 브리프</Link>}
-        {older && newer && " · "}
-        {newer && <Link href={`/brief/${newer}`}>다음 브리프 →</Link>}
+      <p className="prev-next">
+        <span>
+          {older && <Link href={`/brief/${older}`}>← 이전 브리프</Link>}
+        </span>
+        <span>
+          {newer && <Link href={`/brief/${newer}`}>다음 브리프 →</Link>}
+        </span>
       </p>
 
       {brief ? (
@@ -85,14 +99,18 @@ export default async function BriefPage({
 
       <h2>채널 비교</h2>
       <ComparisonTable snapshot={snapshot} />
-      <p>
+      <figure className="brief-figure">
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
           className="brief-image"
           src={`/brief-${date}.png`}
           alt={`${date} 채널 비교표`}
         />
-      </p>
+        <figcaption>
+          <b>표</b>
+          {fmtDateKo(date)} 채널 비교표
+        </figcaption>
+      </figure>
 
       <h2>채널별 카드</h2>
       <div className="channel-cards">
@@ -111,22 +129,38 @@ export default async function BriefPage({
                 />
                 {ch.name}
               </h3>
-              <p>구독자 {fmtMan(ch.subscribers)}</p>
-              <p>
-                업로드 {ch.total}
-                {minimum ? "+" : ""}건 (일반 {ch.counts["일반"] ?? 0} / 쇼츠{" "}
-                {ch.counts["쇼츠"] ?? 0} / 라이브 {ch.counts["라이브"] ?? 0})
-              </p>
-              <p>슈퍼챗 최근 7일 {playboardText(ch)}</p>
+              <dl>
+                <div className="row">
+                  <dt>구독자</dt>
+                  <dd>{fmtMan(ch.subscribers)}</dd>
+                </div>
+                <div className="row">
+                  <dt>업로드</dt>
+                  <dd>
+                    {ch.total}
+                    {minimum ? "+" : ""}건
+                  </dd>
+                </div>
+                <div className="row">
+                  <dt>구성</dt>
+                  <dd>
+                    일반 {ch.counts["일반"] ?? 0} · 쇼츠{" "}
+                    {ch.counts["쇼츠"] ?? 0} · 라이브 {ch.counts["라이브"] ?? 0}
+                  </dd>
+                </div>
+                <div className="row">
+                  <dt>슈퍼챗 7일</dt>
+                  <dd>{playboardText(ch)}</dd>
+                </div>
+              </dl>
               {top && (
-                <p>
-                  최다 조회{" "}
+                <p className="card-top">
+                  <span className="label">
+                    최다 조회 · {fmtViews(top.views, top.views_exact_flag)}
+                  </span>
                   <a href={top.url} target="_blank" rel="noopener noreferrer">
                     {top.title}
-                  </a>{" "}
-                  <span className="muted">
-                    {fmtViews(top.views, top.views_exact_flag)}
-                  </span>
+                  </a>
                 </p>
               )}
             </article>
