@@ -5,7 +5,7 @@ import { listDates } from "@/lib/data";
 
 export const metadata: Metadata = {
   metadataBase: new URL(
-    process.env.NEXT_PUBLIC_SITE_URL ?? "https://media-youtube-brief.vercel.app",
+    process.env.NEXT_PUBLIC_SITE_URL ?? "https://media-youtube-brief.pages.dev",
   ),
   title: "언론사 유튜브 비교 브리프",
   description:
