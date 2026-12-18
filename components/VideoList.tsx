@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useId, useMemo, useState } from "react";
 import { channelColor, fmtViews } from "@/lib/format";
 
 export interface VideoRow {
@@ -26,6 +26,8 @@ export default function VideoList({ videos }: { videos: VideoRow[] }) {
   const [format, setFormat] = useState("전체");
   const [query, setQuery] = useState("");
   const [sort, setSort] = useState<"views" | "comments" | "recent">("views");
+  const [open, setOpen] = useState(false);
+  const bodyId = useId();
 
   const rows = useMemo(() => {
     const q = query.trim().toLowerCase();
@@ -45,6 +47,21 @@ export default function VideoList({ videos }: { videos: VideoRow[] }) {
 
   return (
     <section>
+      <button
+        type="button"
+        className="video-toggle"
+        aria-expanded={open}
+        aria-controls={bodyId}
+        onClick={() => setOpen((v) => !v)}
+      >
+        <span>
+          전체 영상 목록 {open ? "접기" : "더보기"} ({videos.length}편)
+        </span>
+        <span className="video-toggle-mark" aria-hidden="true">
+          {open ? "▴" : "▾"}
+        </span>
+      </button>
+      <div id={bodyId} className="video-list-body" hidden={!open}>
       <div className="filters">
         <input
           type="search"
@@ -113,6 +130,7 @@ export default function VideoList({ videos }: { videos: VideoRow[] }) {
         ))}
       </ol>
       {rows.length === 0 && <p>조건에 맞는 영상이 없습니다.</p>}
+      </div>
     </section>
   );
 }

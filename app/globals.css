@@ -481,6 +481,35 @@ figure.brief-figure figcaption b {
 .chip.active { background: var(--navy); color: #fff; }
 
 /* ---------- 전체 영상 목록 ---------- */
+/* 기본 접힘: 더보기 버튼을 눌러야 필터와 목록이 펼쳐진다 */
+.video-toggle {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  width: 100%;
+  min-height: 3rem;
+  padding: 0.75rem 1rem;
+  border: 1px solid #b9b094;
+  border-top: 3px solid var(--rule-dark);
+  border-radius: 0;
+  background: #fffdf8;
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: 0.95rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-align: left;
+  cursor: pointer;
+}
+.video-toggle:hover { background: var(--paper-warm); }
+.video-toggle:focus-visible {
+  outline: 2px solid var(--navy);
+  outline-offset: -1px;
+}
+.video-toggle-mark { color: var(--muted); font-size: 0.85rem; }
+.video-list-body { padding-top: 0.9rem; }
+.video-list-body[hidden] { display: none; }
 .video-list { list-style: none; padding: 0; margin: 0.6rem 0 0; counter-reset: video; }
 .video-list li {
   display: flex;
@@ -568,7 +597,8 @@ figure.brief-figure figcaption b {
 @media print {
   body { background: #fff; }
   .sheet { box-shadow: none; border: none; max-width: none; }
-  .site-header nav, .filters, .prev-next { display: none; }
+  .site-header nav, .filters, .prev-next, .video-toggle { display: none; }
+  .video-list-body[hidden] { display: block; }
   main { padding: 1rem 0; }
   .site-header, .site-footer { padding-left: 0; padding-right: 0; margin-left: 0; margin-right: 0; }
   a { color: var(--ink); }
