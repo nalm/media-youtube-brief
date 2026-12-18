@@ -67,7 +67,7 @@ export default function HomePage() {
                   className="dot"
                   style={{ background: channelColor(v.channel) }}
                 />
-                [{v.channel}] · {v.format}
+                {v.channel} · {v.format}
               </div>
             </div>
             <div className="metrics">

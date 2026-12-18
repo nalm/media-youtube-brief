@@ -196,29 +196,113 @@ main h2::after {
 }
 
 /* ---------- 브리프 본문(개조식) ---------- */
-.markdown { font-size: 1rem; }
-.markdown p { margin: 0.8rem 0; }
+/* 읽기 좋은 폭으로 제한하고, 넉넉한 줄간격으로 문서답게 조판 */
+.markdown {
+  max-width: 45rem;
+  font-size: 1.0625rem;
+  line-height: 1.75;
+  color: var(--ink);
+}
+.markdown > h2:first-child { margin-top: 0.4rem; }
+.markdown h2 { font-size: 1.18rem; margin-top: 2.4rem; }
+.markdown h3 {
+  font-family: var(--serif);
+  font-size: 1.02rem;
+  font-weight: 900;
+  margin: 1.6rem 0 0.5rem;
+}
+.markdown p { margin: 0.9rem 0; }
 .markdown ul {
   list-style: none;
   padding: 0;
-  margin: 0.4rem 0 1rem;
+  margin: 0.2rem 0 1.1rem;
 }
-.markdown li {
+.markdown ul li {
   position: relative;
-  padding: 0.42rem 0 0.42rem 1.35rem;
+  padding: 0.55rem 0 0.55rem 1.4rem;
   border-bottom: 1px dotted var(--rule);
-  line-height: 1.65;
+  line-height: 1.72;
 }
-.markdown li::before {
+.markdown ul li::before {
   content: "—";
   position: absolute;
   left: 0;
   color: var(--accent);
   font-weight: 700;
 }
-.markdown li:last-child { border-bottom: none; }
-.markdown a { font-weight: 500; }
-.markdown strong { color: var(--navy); }
+.markdown ul li:last-child { border-bottom: none; }
+.markdown a {
+  color: var(--navy);
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-color: rgba(27, 42, 74, 0.35);
+  text-underline-offset: 3px;
+}
+.markdown a:hover {
+  color: var(--accent);
+  text-decoration-color: var(--accent);
+}
+.markdown strong { color: var(--navy); font-weight: 700; }
+.markdown strong.num {
+  color: var(--ink);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.markdown .item-label { margin-right: 0.35em; }
+.markdown .item-label::after { content: ":"; color: var(--muted); }
+.markdown code {
+  font-family: inherit;
+  background: var(--paper-warm);
+  padding: 0 0.3em;
+}
+/* [채널] 표시는 대괄호 대신 작은 태그로 */
+.channel-tag {
+  display: inline-block;
+  font-size: 0.74em;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--ink-soft);
+  background: var(--paper-warm);
+  border: 1px solid var(--rule);
+  padding: 0.08em 0.5em;
+  margin-right: 0.55em;
+  vertical-align: 0.12em;
+  white-space: nowrap;
+}
+/* 상위 5편 등 번호 목록: 순위 숫자 + 제목 + 지표 열 */
+.markdown ol.ranked {
+  list-style: none;
+  padding: 0;
+  margin: 0.2rem 0 1.1rem;
+  border-top: 1px solid var(--rule-dark);
+}
+.markdown ol.ranked li {
+  display: grid;
+  grid-template-columns: 2.6rem minmax(0, 1fr) auto;
+  gap: 0.2rem 1rem;
+  align-items: baseline;
+  padding: 0.8rem 0.3rem;
+  border-bottom: 1px solid var(--rule);
+  line-height: 1.6;
+}
+.markdown ol.ranked li:first-child { background: var(--highlight); }
+.markdown .rank-num {
+  font-family: var(--serif);
+  font-size: 1.7rem;
+  font-weight: 900;
+  line-height: 1.1;
+  color: var(--navy);
+  text-align: center;
+}
+.markdown ol.ranked li:first-child .rank-num { color: var(--accent); }
+.markdown .rank-main { min-width: 0; overflow-wrap: break-word; }
+.markdown .rank-metrics {
+  font-size: 0.92rem;
+  color: var(--ink-soft);
+  text-align: right;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
 
 /* ---------- 채널 점 ---------- */
 .dot {
@@ -579,6 +663,13 @@ figure.brief-figure figcaption b {
   }
 }
 @media (max-width: 720px) {
+  .markdown { font-size: 1rem; line-height: 1.72; }
+  .markdown ol.ranked li { grid-template-columns: 2.2rem minmax(0, 1fr); }
+  .markdown .rank-metrics {
+    grid-column: 2;
+    text-align: left;
+    white-space: normal;
+  }
   .site-header { padding: 1.2rem 1.1rem 0; }
   main { padding: 1.4rem 1.1rem 2rem; }
   .site-footer { margin: 0 1.1rem; }
