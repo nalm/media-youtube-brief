@@ -1,0 +1,3536 @@
+{
+ "date": "2026-12-23",
+ "window_start": "2026-12-22 09:00",
+ "window_end": "2026-12-23 09:00",
+ "window_hours": 24,
+ "collected_at": "2026-12-23 08:58",
+ "test": false,
+ "channels": [
+  {
+   "name": "오마이TV",
+   "path": "/@OhmynewsTV",
+   "channel_id": "UClAfLVQYZSLrMAQQ_SXPVZw",
+   "subscribers": 2450000,
+   "subscribers_text": "구독자 245만명",
+   "counts": {
+    "일반": 44,
+    "쇼츠": 15,
+    "라이브": 11
+   },
+   "total": 70,
+   "capped": false,
+   "uploads": [
+    {
+     "video_id": "6AFs5yQwQA4",
+     "title": "[현장] \"내려와 XX야!\" \"XX야??\" 곽규택 욕설에 역대급 폭발한 한병도",
+     "parts": [
+      "26만",
+      "16시간 전"
+     ],
+     "badges": [
+      "2:43"
+     ],
+     "format": "일반",
+     "views_list": 260000,
+     "views_text": "26만",
+     "url": "https://www.youtube.com/watch?v=6AFs5yQwQA4",
+     "views": 267222,
+     "views_exact_flag": true,
+     "views_exact": 267222,
+     "comments": 1171
+    },
+    {
+     "video_id": "txephBkepYE",
+     "title": "[현장] 국힘 항의에 한병도 '역대급 폭발'…아수라장된 국회 본회의장",
+     "parts": [
+      "10만",
+      "18시간 전"
+     ],
+     "badges": [
+      "6:17"
+     ],
+     "format": "일반",
+     "views_list": 100000,
+     "views_text": "10만",
+     "url": "https://www.youtube.com/watch?v=txephBkepYE",
+     "views": 102869,
+     "views_exact_flag": true,
+     "views_exact": 102869,
+     "comments": 484
+    },
+    {
+     "video_id": "RWNeogkhW3Q",
+     "title": "[박정호의 핫스팟 12월 22일] 재심 기각 최민희, 당원자격 정지 2년 확정! 정청래 \"불공정해\" 반발 (전현희-신인규-강수영-이경태)",
+     "parts": [
+      "8.8만",
+      "스트리밍 시간: 19시간 전"
+     ],
+     "badges": [
+      "4:50:45"
+     ],
+     "format": "라이브",
+     "views_list": 88000,
+     "views_text": "8.8만",
+     "url": "https://www.youtube.com/watch?v=RWNeogkhW3Q",
+     "views": 88938,
+     "views_exact_flag": true,
+     "views_exact": 88938,
+     "comments": 7
+    },
+    {
+     "video_id": "5UkNOykU69I",
+     "title": "한준호 향한 국힘 외침 속 가만히 서있는 배현진 #shorts",
+     "parts": [],
+     "badges": [],
+     "format": "쇼츠",
+     "views_list": null,
+     "views_text": null,
+     "views_exact": 78497,
+     "is_live": false,
+     "published_at": "2026-12-22T16:52:04+09:00",
+     "url": "https://www.youtube.com/watch?v=5UkNOykU69I",
+     "views": 78497,
+     "views_exact_flag": true,
+     "comments": 1277
+    },
+    {
+     "video_id": "oIXiEBWDsWs",
+     "title": "\"그만 짖어!\" 김태규 고성 제압한 최혁진 #shorts",
+     "parts": [],
+     "badges": [],
+     "format": "쇼츠",
+     "views_list": null,
+     "views_text": null,
+     "views_exact": 71279,
+     "is_live": false,
+     "published_at": "2026-12-22T17:33:23+09:00",
+     "url": "https://www.youtube.com/watch?v=oIXiEBWDsWs",
+     "views": 71279,
+     "views_exact_flag": true,
+     "comments": 503
+    },
+    {
+     "video_id": "IZ3kF71zI3Y",
+     "title": "[현장] '본회의 첫 출석' 한준호 신임 장관…쌍따봉 받은 '전임' 윤호중",
+     "parts": [
+      "4.4만",
+      "18시간 전"
+     ],
+     "badges": [
+      "5:06"
+     ],
+     "format": "일반",
+     "views_list": 44000,
+     "views_text": "4.4만",
+     "url": "https://www.youtube.com/watch?v=IZ3kF71zI3Y",
+     "views": 44018,
+     "views_exact_flag": true,
+     "views_exact": 44018,
+     "comments": 114
+    },
+    {
+     "video_id": "6UyoD1t6FtI",
+     "title": "대학생 국회 행진 전날, 민주당이 보낸 긴급 공지",
+     "parts": [
+      "3.6만",
+      "14시간 전"
+     ],
+     "badges": [
+      "4:08"
+     ],
+     "format": "일반",
+     "views_list": 36000,
+     "views_text": "3.6만",
+     "url": "https://www.youtube.com/watch?v=6UyoD1t6FtI",
+     "views": 36954,
+     "views_exact_flag": true,
+     "views_exact": 36954,
+     "comments": 247
+    },
+    {
+     "video_id": "nP7s350fy7I",
+     "title": "[현장] 이재명 대통령 대면 전, 국무회의장서 포착된 한준호 포함 장관들 모습은",
+     "parts": [
+      "3.6만",
+      "16시간 전"
+     ],
+     "badges": [
+      "3:56"
+     ],
+     "format": "일반",
+     "views_list": 36000,
+     "views_text": "3.6만",
+     "url": "https://www.youtube.com/watch?v=nP7s350fy7I",
+     "views": 36588,
+     "views_exact_flag": true,
+     "views_exact": 36588,
+     "comments": 110
+    },
+    {
+     "video_id": "Z6_zHLfooBA",
+     "title": "취임 인사 위해 국회 찾은 강유정 문체부 장관 #shorts",
+     "parts": [],
+     "badges": [],
+     "format": "쇼츠",
+     "views_list": null,
+     "views_text": null,
+     "views_exact": 34856,
+     "is_live": false,
+     "published_at": "2026-12-22T17:57:55+09:00",
+     "url": "https://www.youtube.com/watch?v=Z6_zHLfooBA",
+     "views": 34856,
+     "views_exact_flag": true,
+     "comments": 18
+    },
+    {
+     "video_id": "3itTjuqweXU",
+     "title": "[생중계] 지도부 총사퇴 요구까지... 혼돈의 국힘 의원총회 (2026. 12. 22. 오후)",
+     "parts": [
+      "2.3만",
+      "스트리밍 시간: 19시간 전"
+     ],
+     "badges": [
+      "9:50"
+     ],
+     "format": "라이브",
+     "views_list": 23000,
+     "views_text": "2.3만",
+     "url": "https://www.youtube.com/watch?v=3itTjuqweXU",
+     "views": 23000,
+     "views_exact_flag": false
+    },
+    {
+     "video_id": "NejD2XDTjoI",
+     "title": "\"내려와 XX야!\" 곽규택 욕설에 폭발한 한병도 #shorts",
+     "parts": [],
+     "badges": [],
+     "format": "쇼츠",
+     "views_list": null,
+     "views_text": null,
+     "views_exact": 22937,
+     "is_live": false,
+     "published_at": "2026-12-22T16:36:24+09:00",
+     "url": "https://www.youtube.com/watch?v=NejD2XDTjoI",
+     "views": 22937,
+     "views_exact_flag": true,
+     "comments": 245
+    },
+    {
+     "video_id": "B5JAbnNkXms",
+     "title": "[생중계] 이재명 대통령, 귀국 다음날 국무회의 주재 (2026. 12. 22. 오전)",
+     "parts": [
+      "2.2만",
+      "스트리밍 시간: 20시간 전"
+     ],
+     "badges": [
+      "3:26:05"
+     ],
+     "format": "라이브",
+     "views_list": 22000,
+     "views_text": "2.2만",
+     "url": "https://www.youtube.com/watch?v=B5JAbnNkXms",
+     "views": 22000,
+     "views_exact_flag": false
+    },
+    {
+     "video_id": "bIaatODkuMY",
+     "title": "[박정호의 핫스팟+강수영] '조희대 성명서' 헌재에 내라! 탄핵 각하 가능성 없어!",
+     "parts": [
+      "2.1만",
+      "19시간 전"
+     ],
+     "badges": [
+      "11:55"
+     ],
+     "format": "일반",
+     "views_list": 21000,
+     "views_text": "2.1만",
+     "url": "https://www.youtube.com/watch?v=bIaatODkuMY",
+     "views": 21000,
+     "views_exact_flag": false
+    },
+    {
+     "video_id": "p0c4-S1esBw",
+     "title": "[현장] 최민희 재심 기각 다음날, 카메라에 잡힌 김민석·정청래 모습",
+     "parts": [
+      "2만",
+      "18시간 전"
+     ],
+     "badges": [
+      "13:10"
+     ],
+     "format": "일반",
+     "views_list": 20000,
+     "views_text": "2만",
+     "url": "https://www.youtube.com/watch?v=p0c4-S1esBw",
+     "views": 20000,
+     "views_exact_flag": false
+    },
+    {
+     "video_id": "YMCfWvPL_1g",
+     "title": "[박정호의 핫스팟+모든 시민은 평론가다!] 최민희 징계에 울먹인 정청래 향한 제천 시민의 호통 \"분탕질 말고 탈당 좀\"",
+     "parts": [
+      "1.8만",
+      "20시간 전"
+     ],
+     "badges": [
+      "20:32"
+     ],
+     "format": "일반",
+     "views_list": 18000,
+     "views_text": "1.8만",
+     "url": "https://www.youtube.com/watch?v=YMCfWvPL_1g",
+     "views": 18000,
+     "views_exact_flag": false
+    },
+    {
+     "video_id": "HVIMiSq0FDE",
+     "title": "[현장]서울대 교수가 꺼낸 '양극화 이슈' …잼통과 이소영, 이해민 '폭풍 토론'",
+     "parts": [
+      "1.7만",
+      "17시간 전"
+     ],
+     "badges": [
+      "7:02"
+     ],
+     "format": "일반",
+     "views_list": 17000,
+     "views_text": "1.7만",
+     "url": "https://www.youtube.com/watch?v=HVIMiSq0FDE",
+     "views": 17000,
+     "views_exact_flag": false
+    },
+    {
+     "video_id": "2Oq7WFqYbiI",
+     "title": "[쏙쏙뉴스] 13년 만에 열린 중앙대 학생총회... '조희대 탄핵소추' 규탄 결의",
+     "parts": [],
+     "badges": [],
+     "format": "쇼츠",
+     "views_list": null,
+     "views_text": null,
+     "views_exact": 14257,
+     "is_live": false,
+     "published_at": "2026-12-22T10:07:50+09:00",
+     "url": "https://www.youtube.com/watch?v=2Oq7WFqYbiI",
+     "views": 14257,
+     "views_exact_flag": true,
+     "comments": 203
+    },
+    {
+     "video_id": "gpMIXqIOgfM",
+     "title": "[생중계] 국힘 상임위 보이콧 이어 민생 법안도 필리버스터 ㄷㄷㄷ 이 시각 국회 본회의 (2026. 12. 22. 오후)",
+     "parts": [
+      "1.4만",
+      "스트리밍 시간: 14시간 전"
+     ],
+     "badges": [
+      "4:36:35"
+     ],
+     "format": "라이브",
+     "views_list": 14000,
+     "views_text": "1.4만",
+     "url": "https://www.youtube.com/watch?v=gpMIXqIOgfM",
+     "views": 14000,
+     "views_exact_flag": false
+    },
+    {
+     "video_id": "gWCDC4o6O-8",
+     "title": "[현장] 정운찬 전 총리 \"정부 노력하는데, 결국 대기업 태도 고쳐야\"",
+     "parts": [
+      "1.4만",
+      "15시간 전"
+     ],
+     "badges": [
+      "8:00"
+     ],
+     "format": "일반",
+     "views_list": 14000,
+     "views_text": "1.4만",
+     "url": "https://www.youtube.com/watch?v=gWCDC4o6O-8",
+     "views": 14000,
+     "views_exact_flag": false
+    },
+    {
+     "video_id": "k4wHHzsbgoM",
+     "title": "[박정호의 핫스팟+전현희+신인규] 최민희 징계 정쟁은 해당행위! 당에서 엄단해야!",
+     "parts": [
+      "1.4만",
+      "19시간 전"
+     ],
+     "badges": [
+      "20:53"
+     ],
+     "format": "일반",
+     "views_list": 14000,
+     "views_text": "1.4만",
+     "url": "https://www.youtube.com/watch?v=k4wHHzsbgoM",
+     "views": 14000,
+     "views_exact_flag": false
+    },
+    {
+     "video_id": "04o9Zz2RqNw",
+     "title": "유치찬란 김태규에 웃참 실패한 최수진 #shorts",
+     "parts": [],
+     "badges": [],
+     "format": "쇼츠",
+     "views_list": null,
+     "views_text": null,
+     "views_exact": 11618,
+     "is_live": false,
+     "published_at": "2026-12-22T18:05:41+09:00",
+     "url": "https://www.youtube.com/watch?v=04o9Zz2RqNw",
+     "views": 11618,
+     "views_exact_flag": true
+    },
+    {
+     "video_id": "sXa-p6jWXV4",
+     "title": "[박정호의 핫스팟+이경태] 이재명 대통령 지지율 20%대 하락, 청와대 반응 들어봤더니 (12월 22일 전체보기)",
+     "parts": [
+      "조회수 1.1만회",
+      "23시간 전"
+     ],
+     "badges": [
+      "10:21"
+     ],
+     "format": "일반",
+     "views_list": 11000,
+     "views_text": "조회수 1.1만회",
+     "views_exact": 11156,
+     "is_live": false,
+     "published_at": "2026-12-22T09:38:24+09:00",
+     "url": "https://www.youtube.com/watch?v=sXa-p6jWXV4",
+     "views": 11156,
+     "views_exact_flag": true
+    },
+    {
+     "video_id": "5FS9K0l4SNE",
+     "title": "[현장] 한준호, 국힘 '거짓말'  비난에도 인사 꾸벅…마이크 잡곤 \"무거운 책임감 느껴\"",
+     "parts": [
+      "1.1만",
+      "17시간 전"
+     ],
+     "badges": [
+      "1:25"
+     ],
+     "format": "일반",
+     "views_list": 11000,
+     "views_text": "1.1만",
+     "url": "https://www.youtube.com/watch?v=5FS9K0l4SNE",
+     "views": 11000,
+     "views_exact_flag": false
+    },
+    {
+     "video_id": "c4GuxV6Yp1s",
+     "title": "[현장] \"법사위서 지방세법 통과했는데…\" 한준호, 회의서 '즉석 의견'",
+     "parts": [
+      "1.1만",
+      "20시간 전"
+     ],
+     "badges": [
+      "8:07"
+     ],
+     "format": "일반",
+     "views_list": 11000,
+     "views_text": "1.1만",
+     "url": "https://www.youtube.com/watch?v=c4GuxV6Yp1s",
+     "views": 11000,
+     "views_exact_flag": false
+    },
+    {
+     "video_id": "9eFEiVhEqP8",
+     "title": "[박정호의 핫스팟+강수영] 끝까지 여론몰이 최민희, 재심 기각 사필귀정! 가처분도 칼기각! (12월 22일 전체보기)",
+     "parts": [
+      "1.1만",
+      "21시간 전"
+     ],
+     "badges": [
+      "57:16"
+     ],
+     "format": "일반",
+     "views_list": 11000,
+     "views_text": "1.1만",
+     "url": "https://www.youtube.com/watch?v=9eFEiVhEqP8",
+     "views": 11000,
+     "views_exact_flag": false
+    },
+    {
+     "video_id": "YwH1mwOGz9Y",
+     "title": "한준호 등장하자 단체로 \"거짓말!\" 외치는 국힘 #shorts",
+     "parts": [],
+     "badges": [],
+     "format": "쇼츠",
+     "views_list": null,
+     "views_text": null,
+     "views_exact": 10032,
+     "is_live": false,
+     "published_at": "2026-12-22T16:44:23+09:00",
+     "url": "https://www.youtube.com/watch?v=YwH1mwOGz9Y",
+     "views": 10032,
+     "views_exact_flag": true
+    },
+    {
+     "video_id": "Du_zrgV4Aw0",
+     "title": "[현장] \"안 들려~ 나도 안 들려~\" 유치찬란 김태규에 빵 터진 국힘",
+     "parts": [
+      "1만",
+      "15시간 전"
+     ],
+     "badges": [
+      "4:00"
+     ],
+     "format": "일반",
+     "views_list": 10000,
+     "views_text": "1만",
+     "url": "https://www.youtube.com/watch?v=Du_zrgV4Aw0",
+     "views": 10000,
+     "views_exact_flag": false
+    },
+    {
+     "video_id": "PKUEsLEe9MY",
+     "title": "[박정호의 핫스팟+전현희+신인규] 김민석 대표 기자회견 잘했다! \"대학생들 목소리 더 경청하고 소통해야\"",
+     "parts": [
+      "9.7천",
+      "20시간 전"
+     ],
+     "badges": [
+      "26:25"
+     ],
+     "format": "일반",
+     "views_list": 9700,
+     "views_text": "9.7천",
+     "url": "https://www.youtube.com/watch?v=PKUEsLEe9MY",
+     "views": 9700,
+     "views_exact_flag": false
+    },
+    {
+     "video_id": "LVKAh2v5rXo",
+     "title": "[현장] 국힘 '단체 야유' 속 일정 소화…꿋꿋했던 한준호 포함 신임 장관들",
+     "parts": [
+      "9.1천",
+      "18시간 전"
+     ],
+     "badges": [
+      "7:24"
+     ],
+     "format": "일반",
+     "views_list": 9100,
+     "views_text": "9.1천",
+     "url": "https://www.youtube.com/watch?v=LVKAh2v5rXo",
+     "views": 9100,
+     "views_exact_flag": false
+    },
+    {
+     "video_id": "34DMNQRz82U",
+     "title": "[현장] \"박판규 합류\" 국회 탄핵소추단, 조희대측 직격 \"가처분 신청 검토? 궁색해\"",
+     "parts": [
+      "8.6천",
+      "스트리밍 시간: 19시간 전"
+     ],
+     "badges": [
+      "17:51"
+     ],
+     "format": "라이브",
+     "views_list": 8600,
+     "views_text": "8.6천",
+     "url": "https://www.youtube.com/watch?v=34DMNQRz82U",
+     "views": 8600,
+     "views_exact_flag": false
+    },
+    {
+     "video_id": "7KKQhg_SlJg",
+     "title": "[박정호의 핫스팟+전현희+신인규] \"조희대 탄핵 규탄보다 중요한 본질 봐야\" '조국 사태'부터 시작된 청년들의 반민주당화! (12월 22일 전체보기)",
+     "parts": [
+      "조회수 7.4천회",
+      "22시간 전"
+     ],
+     "badges": [
+      "59:16"
+     ],
+     "format": "일반",
+     "views_list": 7400,
+     "views_text": "조회수 7.4천회",
+     "url": "https://www.youtube.com/watch?v=7KKQhg_SlJg",
+     "views": 7400,
+     "views_exact_flag": false
+    },
+    {
+     "video_id": "1exDJLoMZqA",
+     "title": "[현장] 이재명 대통령, 국힘 '한미정상회담 비난' 두고 \"국익 고심하라\" 작심 발언",
+     "parts": [
+      "조회수 7천회",
+      "22시간 전"
+     ],
+     "badges": [
+      "2:25"
+     ],
+     "format": "일반",
+     "views_list": 7000,
+     "views_text": "조회수 7천회",
+     "url": "https://www.youtube.com/watch?v=1exDJLoMZqA",
+     "views": 7000,
+     "views_exact_flag": false
+    },
+    {
+     "video_id": "myXy8ENWNAE",
+     "title": "[생중계] 중소기업인들 만난 이재명 대통령, 경청 간담회 (2026. 12. 22. 오후)",
+     "parts": [
+      "6.5천",
+      "스트리밍 시간: 16시간 전"
+     ],
+     "badges": [
+      "1:43:38"
+     ],
+     "format": "라이브",
+     "views_list": 6500,
+     "views_text": "6.5천",
+     "url": "https://www.youtube.com/watch?v=myXy8ENWNAE",
+     "views": 6500,
+     "views_exact_flag": false
+    },
+    {
+     "video_id": "TKqGT3CFGm0",
+     "title": "[현장] \"국가부채 줄었다고 마냥 즐거워 할 건가\" 10분 넘게 쏟아진 이재명 대통령 '폭풍 발언'",
+     "parts": [
+      "6.3천",
+      "20시간 전"
+     ],
+     "badges": [
+      "15:38"
+     ],
+     "format": "일반",
+     "views_list": 6300,
+     "views_text": "6.3천",
+     "url": "https://www.youtube.com/watch?v=TKqGT3CFGm0",
+     "views": 6300,
+     "views_exact_flag": false
+    },
+    {
+     "video_id": "UJo-X7Hx_cA",
+     "title": "[현장] \"국정 패러다임 전면 전환\" '파격 발언' 이재명 대통령 \"가시밭길 피하지 않고 총력\"",
+     "parts": [
+      "조회수 5.9천회",
+      "22시간 전"
+     ],
+     "badges": [
+      "14:10"
+     ],
+     "format": "일반",
+     "views_list": 5900,
+     "views_text": "조회수 5.9천회",
+     "url": "https://www.youtube.com/watch?v=UJo-X7Hx_cA",
+     "views": 5900,
+     "views_exact_flag": false
+    },
+    {
+     "video_id": "Bwhcf2PBpjI",
+     "title": "[생중계] 더불어민주당 원내대책회의 (2026. 12. 22. 오전)",
+     "parts": [
+      "5.6천",
+      "스트리밍 시간: 22시간 전"
+     ],
+     "badges": [
+      "33:36"
+     ],
+     "format": "라이브",
+     "views_list": 5600,
+     "views_text": "5.6천",
+     "url": "https://www.youtube.com/watch?v=Bwhcf2PBpjI",
+     "views": 5600,
+     "views_exact_flag": false
+    },
+    {
+     "video_id": "YNLXr9YMdHY",
+     "title": "\"폭력 의장 사과해!\" 의장석 둘러싼 국힘 #shorts",
+     "parts": [],
+     "badges": [],
+     "format": "쇼츠",
+     "views_list": null,
+     "views_text": null,
+     "views_exact": 4959,
+     "is_live": false,
+     "published_at": "2026-12-22T15:53:50+09:00",
+     "url": "https://www.youtube.com/watch?v=YNLXr9YMdHY",
+     "views": 4959,
+     "views_exact_flag": true
+    },
+    {
+     "video_id": "ycTfiiG7CTM",
+     "title": "[현장] \"신입보다 AI 시킨다는데, 반대로…\" 대통령이 꺼낸 '뜻밖의 해법'",
+     "parts": [
+      "4.8천",
+      "21시간 전"
+     ],
+     "badges": [
+      "11:43"
+     ],
+     "format": "일반",
+     "views_list": 4800,
+     "views_text": "4.8천",
+     "url": "https://www.youtube.com/watch?v=ycTfiiG7CTM",
+     "views": 4800,
+     "views_exact_flag": false
+    },
+    {
+     "video_id": "1klHvl9VwNQ",
+     "title": "[현장] \"버스 안에서 뛰어도 똑같아! 장관 총력을!!!\" 대통령이 꼽은 '중요 과제'는",
+     "parts": [
+      "4.6천",
+      "19시간 전"
+     ],
+     "badges": [
+      "15:31"
+     ],
+     "format": "일반",
+     "views_list": 4600,
+     "views_text": "4.6천",
+     "url": "https://www.youtube.com/watch?v=1klHvl9VwNQ",
+     "views": 4600,
+     "views_exact_flag": false
+    },
+    {
+     "video_id": "or5YiPupQNo",
+     "title": "[현장] \"갈등·긴장 문제 해결책은 복종\" 이재명 대통령, 회의장서 '작심 발언'",
+     "parts": [
+      "조회수 4.4천회",
+      "22시간 전"
+     ],
+     "badges": [
+      "7:54"
+     ],
+     "format": "일반",
+     "views_list": 4400,
+     "views_text": "조회수 4.4천회",
+     "url": "https://www.youtube.com/watch?v=or5YiPupQNo",
+     "views": 4400,
+     "views_exact_flag": false
+    },
+    {
+     "video_id": "2RUQvIG_aaE",
+     "title": "[박정호의 핫스팟+강수영] 정청래, 최민희 징계 확정에 가처분 신청? 기각된다!",
+     "parts": [
+      "4.3천",
+      "19시간 전"
+     ],
+     "badges": [
+      "15:07"
+     ],
+     "format": "일반",
+     "views_list": 4300,
+     "views_text": "4.3천",
+     "url": "https://www.youtube.com/watch?v=2RUQvIG_aaE",
+     "views": 4300,
+     "views_exact_flag": false
+    },
+    {
+     "video_id": "eKoVUag1kzo",
+     "title": "대학생 국회 행진 하루 앞두고 김민석 대표가 기자들 만난 이유 #Shorts",
+     "parts": [],
+     "badges": [],
+     "format": "쇼츠",
+     "views_list": null,
+     "views_text": null,
+     "views_exact": 3936,
+     "is_live": false,
+     "published_at": "2026-12-22T19:53:00+09:00",
+     "url": "https://www.youtube.com/watch?v=eKoVUag1kzo",
+     "views": 3936,
+     "views_exact_flag": true
+    },
+    {
+     "video_id": "5uAdeWuFmxY",
+     "title": "[현장]이재명 대통령 \"국민 위협할 범죄, 발붙이지 못하도록 분발\" '작심 당부'",
+     "parts": [
+      "조회수 3.9천회",
+      "21시간 전"
+     ],
+     "badges": [
+      "4:47"
+     ],
+     "format": "일반",
+     "views_list": 3900,
+     "views_text": "조회수 3.9천회",
+     "url": "https://www.youtube.com/watch?v=5uAdeWuFmxY",
+     "views": 3900,
+     "views_exact_flag": false
+    },
+    {
+     "video_id": "Yj0mHRhITJI",
+     "title": "[생중계] 김상욱 울산시장의 신문 읽어주는 시장 (2026. 12. 22. 오전)",
+     "parts": [
+      "3.7천",
+      "스트리밍 시간: 23시간 전"
+     ],
+     "badges": [
+      "37:05"
+     ],
+     "format": "라이브",
+     "views_list": 3700,
+     "views_text": "3.7천",
+     "views_exact": 3772,
+     "is_live": false,
+     "published_at": "2026-12-22T09:09:45+09:00",
+     "url": "https://www.youtube.com/watch?v=Yj0mHRhITJI",
+     "views": 3772,
+     "views_exact_flag": true
+    },
+    {
+     "video_id": "8jX6yO2jqwQ",
+     "title": "김상욱 \"내가 풍향계? 민주당 사랑해, 다만 탄핵은 신중했어야...\"",
+     "parts": [
+      "조회수 3.6천회",
+      "23시간 전"
+     ],
+     "badges": [
+      "15:18"
+     ],
+     "format": "일반",
+     "views_list": 3600,
+     "views_text": "조회수 3.6천회",
+     "views_exact": 3685,
+     "is_live": false,
+     "published_at": "2026-12-22T09:14:51+09:00",
+     "url": "https://www.youtube.com/watch?v=8jX6yO2jqwQ",
+     "views": 3685,
+     "views_exact_flag": true
+    },
+    {
+     "video_id": "H2mtR_UPhCo",
+     "title": "[생중계] 김용 허위보도 및 경찰 수사 강력 규탄 기자회견 (2026. 12. 22. 오전)",
+     "parts": [
+      "3.6천",
+      "스트리밍 시간: 22시간 전"
+     ],
+     "badges": [
+      "17:36"
+     ],
+     "format": "라이브",
+     "views_list": 3600,
+     "views_text": "3.6천",
+     "url": "https://www.youtube.com/watch?v=H2mtR_UPhCo",
+     "views": 3600,
+     "views_exact_flag": false
+    },
+    {
+     "video_id": "how2UIhibkc",
+     "title": "스카프 아저씨 모자 글귀",
+     "parts": [],
+     "badges": [],
+     "format": "쇼츠",
+     "views_list": null,
+     "views_text": null,
+     "views_exact": 3482,
+     "is_live": false,
+     "published_at": "2026-12-22T15:08:54+09:00",
+     "url": "https://www.youtube.com/watch?v=how2UIhibkc",
+     "views": 3482,
+     "views_exact_flag": true
+    },
+    {
+     "video_id": "OBN3Q1AfLf8",
+     "title": "[현장] \"대학생 만남 이후 탄핵 입장 달라지나\" 질문에 김민석 \"저는…\"",
+     "parts": [
+      "조회수 3.4천회",
+      "23시간 전"
+     ],
+     "badges": [
+      "12:14"
+     ],
+     "format": "일반",
+     "views_list": 3400,
+     "views_text": "조회수 3.4천회",
+     "views_exact": 3478,
+     "is_live": false,
+     "published_at": "2026-12-22T09:52:39+09:00",
+     "url": "https://www.youtube.com/watch?v=OBN3Q1AfLf8",
+     "views": 3478,
+     "views_exact_flag": true
+    },
+    {
+     "video_id": "fXPPd5Cd2zI",
+     "title": "[생중계] 김민석 더불어민주당 대표, 전국 대학총학생회 공동행동 집회 관련 입장 발표 (2026. 12. 22. 오전)",
+     "parts": [
+      "3.4천",
+      "스트리밍 시간: 23시간 전"
+     ],
+     "badges": [
+      "16:20"
+     ],
+     "format": "라이브",
+     "views_list": 3400,
+     "views_text": "3.4천",
+     "views_exact": 3443,
+     "is_live": false,
+     "published_at": "2026-12-22T09:28:32+09:00",
+     "url": "https://www.youtube.com/watch?v=fXPPd5Cd2zI",
+     "views": 3443,
+     "views_exact_flag": true
+    },
+    {
+     "video_id": "MgHfxZZG7_8",
+     "title": "[쏙쏙뉴스] 이동원 민주당 전국대학생위원장이 본 대학가의 '조희대 탄핵 규탄' 여론 확산 이유",
+     "parts": [
+      "3.3천",
+      "15시간 전"
+     ],
+     "badges": [
+      "6:24"
+     ],
+     "format": "일반",
+     "views_list": 3300,
+     "views_text": "3.3천",
+     "url": "https://www.youtube.com/watch?v=MgHfxZZG7_8",
+     "views": 3300,
+     "views_exact_flag": false
+    },
+    {
+     "video_id": "pjIpbUGNoCw",
+     "title": "[현장] 김민석, '조희대 탄핵 반대' 대학가 향해 \"원하는 방식으로 주제 제약 없의 논의하자\"",
+     "parts": [
+      "조회수 3천회",
+      "23시간 전"
+     ],
+     "badges": [
+      "2:29"
+     ],
+     "format": "일반",
+     "views_list": 3000,
+     "views_text": "조회수 3천회",
+     "views_exact": 3125,
+     "is_live": false,
+     "published_at": "2026-12-22T09:16:34+09:00",
+     "url": "https://www.youtube.com/watch?v=pjIpbUGNoCw",
+     "views": 3125,
+     "views_exact_flag": true
+    },
+    {
+     "video_id": "61YFZjXVtIk",
+     "title": "김민석, 대학 총학생회 공동행동에 “학생과의 소통 부족 지적 겸허히 수용… 대화 노력 강화” #shorts",
+     "parts": [],
+     "badges": [],
+     "format": "쇼츠",
+     "views_list": null,
+     "views_text": null,
+     "views_exact": 2773,
+     "is_live": false,
+     "published_at": "2026-12-22T16:02:55+09:00",
+     "url": "https://www.youtube.com/watch?v=61YFZjXVtIk",
+     "views": 2773,
+     "views_exact_flag": true
+    },
+    {
+     "video_id": "vWIFDlPDjLI",
+     "title": "[현장] \"납품대금 지급기한 30일 단축 '환영'\" 심승일 기업인 감사에 대통령이 꺼낸 말은",
+     "parts": [
+      "2.6천",
+      "14시간 전"
+     ],
+     "badges": [
+      "4:30"
+     ],
+     "format": "일반",
+     "views_list": 2600,
+     "views_text": "2.6천",
+     "url": "https://www.youtube.com/watch?v=vWIFDlPDjLI",
+     "views": 2600,
+     "views_exact_flag": false
+    },
+    {
+     "video_id": "uoy54ELGQ0U",
+     "title": "[민티07] 김민석, '성장통' 발언 비판에 \"새로 경험하는 문제란 의미\"",
+     "parts": [
+      "조회수 2.2천회",
+      "23시간 전"
+     ],
+     "badges": [
+      "20:36"
+     ],
+     "format": "일반",
+     "views_list": 2200,
+     "views_text": "조회수 2.2천회",
+     "views_exact": 2258,
+     "is_live": false,
+     "published_at": "2026-12-22T09:21:12+09:00",
+     "url": "https://www.youtube.com/watch?v=uoy54ELGQ0U",
+     "views": 2258,
+     "views_exact_flag": true
+    },
+    {
+     "video_id": "pNrqL-aENgo",
+     "title": "[현장] \"계속 말을 ㅋㅋ\" 두손 번쩍 든 기업인의 '영업식 멘트'에 웃음 터진 잼통",
+     "parts": [
+      "2천",
+      "16시간 전"
+     ],
+     "badges": [
+      "6:49"
+     ],
+     "format": "일반",
+     "views_list": 2000,
+     "views_text": "2천",
+     "url": "https://www.youtube.com/watch?v=pNrqL-aENgo",
+     "views": 2000,
+     "views_exact_flag": false
+    },
+    {
+     "video_id": "U6mwksc8378",
+     "title": "[현장] 이재명 대통령, 참모들 앞 'AI 주권 확보' 의지 피력 \"모두아이 중대 도전\"",
+     "parts": [
+      "조회수 2천회",
+      "21시간 전"
+     ],
+     "badges": [
+      "4:15"
+     ],
+     "format": "일반",
+     "views_list": 2000,
+     "views_text": "조회수 2천회",
+     "url": "https://www.youtube.com/watch?v=U6mwksc8378",
+     "views": 2000,
+     "views_exact_flag": false
+    },
+    {
+     "video_id": "4cX8JFRG5Bo",
+     "title": "[현장] \"다시 대통령과 일을\" 홍익표·임웅순 신임 장관 포부에 박수 나온 청와대",
+     "parts": [
+      "조회수 1.9천회",
+      "22시간 전"
+     ],
+     "badges": [
+      "2:23"
+     ],
+     "format": "일반",
+     "views_list": 1900,
+     "views_text": "조회수 1.9천회",
+     "url": "https://www.youtube.com/watch?v=4cX8JFRG5Bo",
+     "views": 1900,
+     "views_exact_flag": false
+    },
+    {
+     "video_id": "c6uhe4lr7Iw",
+     "title": "[현장] \"공개 지시했는데\" 이재명 대통령, '364일 꼼수' 고용계약 질타",
+     "parts": [
+      "1.7천",
+      "21시간 전"
+     ],
+     "badges": [
+      "4:45"
+     ],
+     "format": "일반",
+     "views_list": 1700,
+     "views_text": "1.7천",
+     "url": "https://www.youtube.com/watch?v=c6uhe4lr7Iw",
+     "views": 1700,
+     "views_exact_flag": false
+    },
+    {
+     "video_id": "agkg4AgJUxU",
+     "title": "[현장] 이재명 대통령 \"전월세 씨가 말랐다고? 통계 보면 물량 늘어나\"",
+     "parts": [
+      "1.6천",
+      "19시간 전"
+     ],
+     "badges": [
+      "7:36"
+     ],
+     "format": "일반",
+     "views_list": 1600,
+     "views_text": "1.6천",
+     "url": "https://www.youtube.com/watch?v=agkg4AgJUxU",
+     "views": 1600,
+     "views_exact_flag": false
+    },
+    {
+     "video_id": "BW9oGNyKJHM",
+     "title": "[박정호의 핫스팟+강수영] 역시 '외교 천재' 이재명 대통령, 트럼프 대응법 대단!..국힘 '억까' 그만해야",
+     "parts": [
+      "1.6천",
+      "19시간 전"
+     ],
+     "badges": [
+      "11:45"
+     ],
+     "format": "일반",
+     "views_list": 1600,
+     "views_text": "1.6천",
+     "url": "https://www.youtube.com/watch?v=BW9oGNyKJHM",
+     "views": 1600,
+     "views_exact_flag": false
+    },
+    {
+     "video_id": "y2aEtjBytgE",
+     "title": "[쏙쏙뉴스] 38살도 청년 전세대출? 2027년 경제정책으로 달라질 내 삶 10가지",
+     "parts": [],
+     "badges": [],
+     "format": "쇼츠",
+     "views_list": null,
+     "views_text": null,
+     "views_exact": 1475,
+     "is_live": false,
+     "published_at": "2026-12-22T18:05:49+09:00",
+     "url": "https://www.youtube.com/watch?v=y2aEtjBytgE",
+     "views": 1475,
+     "views_exact_flag": true
+    },
+    {
+     "video_id": "Af8K-9nmJEY",
+     "title": "[현장] 이재명 대통령 '공정거래 환경 조성' 약속에 박수 친 중소기업인들",
+     "parts": [
+      "1.3천",
+      "17시간 전"
+     ],
+     "badges": [
+      "3:02"
+     ],
+     "format": "일반",
+     "views_list": 1300,
+     "views_text": "1.3천",
+     "url": "https://www.youtube.com/watch?v=Af8K-9nmJEY",
+     "views": 1300,
+     "views_exact_flag": false
+    },
+    {
+     "video_id": "6k2E2gjSUsU",
+     "title": "[현장] 김민석 \"조희대 탄핵에 대한 국민적 공감대 더욱 끌어올릴 것\"",
+     "parts": [
+      "1.3천",
+      "18시간 전"
+     ],
+     "badges": [
+      "3:31"
+     ],
+     "format": "일반",
+     "views_list": 1300,
+     "views_text": "1.3천",
+     "url": "https://www.youtube.com/watch?v=6k2E2gjSUsU",
+     "views": 1300,
+     "views_exact_flag": false
+    },
+    {
+     "video_id": "jv8vZEtX588",
+     "title": "[현장] '신속 단속 주문' 이재명 대통령 \"부동산 가격 띄어서 부당이득 취한 건 망국 행위\"",
+     "parts": [
+      "1.3천",
+      "19시간 전"
+     ],
+     "badges": [
+      "6:39"
+     ],
+     "format": "일반",
+     "views_list": 1300,
+     "views_text": "1.3천",
+     "url": "https://www.youtube.com/watch?v=jv8vZEtX588",
+     "views": 1300,
+     "views_exact_flag": false
+    },
+    {
+     "video_id": "2TLRuadmbkk",
+     "title": "한병도, '조희대 탄핵 반대' 대학생 행진에 \"겸허한 자세로 끝까지 들을 것\"",
+     "parts": [
+      "조회수 1천회",
+      "23시간 전"
+     ],
+     "badges": [
+      "6:26"
+     ],
+     "format": "일반",
+     "views_list": 1000,
+     "views_text": "조회수 1천회",
+     "views_exact": 1058,
+     "is_live": false,
+     "published_at": "2026-12-22T09:57:52+09:00",
+     "url": "https://www.youtube.com/watch?v=2TLRuadmbkk",
+     "views": 1058,
+     "views_exact_flag": true
+    },
+    {
+     "video_id": "fnytYgDBZzM",
+     "title": "[박정호의 핫스팟 12월 23일] '공천 불가' 최민희, 정청래와 사찰행 왜? '조희대 탄핵 규탄' 대학생 행진! (조계원-최진봉-김재연-신인규-이경태)",
+     "parts": [
+      "400명 시청 중"
+     ],
+     "badges": [
+      "라이브"
+     ],
+     "format": "라이브",
+     "views_list": null,
+     "views_text": null,
+     "views_exact": 927,
+     "is_live": true,
+     "published_at": "2026-12-23T08:08:52+09:00",
+     "url": "https://www.youtube.com/watch?v=fnytYgDBZzM",
+     "views": 927,
+     "views_exact_flag": true
+    },
+    {
+     "video_id": "CBh2g5OF-xM",
+     "title": "김민석, 대학 총학생회 공동행동에 “학생과의 소통 부족 지적 겸허히 수용… 대화 노력 강화”",
+     "parts": [
+      "조회수 765회",
+      "22시간 전"
+     ],
+     "badges": [
+      "1:59"
+     ],
+     "format": "일반",
+     "views_list": 765,
+     "views_text": "조회수 765회",
+     "url": "https://www.youtube.com/watch?v=CBh2g5OF-xM",
+     "views": 765,
+     "views_exact_flag": false
+    },
+    {
+     "video_id": "-oK15hCnp4I",
+     "title": "[쏙쏙뉴스] 야반도주한 딸이 신문에 낸 '결혼 광고'",
+     "parts": [],
+     "badges": [],
+     "format": "쇼츠",
+     "views_list": null,
+     "views_text": null,
+     "views_exact": 749,
+     "is_live": false,
+     "published_at": "2026-12-22T10:56:04+09:00",
+     "url": "https://www.youtube.com/watch?v=-oK15hCnp4I",
+     "views": 749,
+     "views_exact_flag": true
+    },
+    {
+     "video_id": "Th7l1F25gWc",
+     "title": "편집 '똥손'도 동영상 손쉽게 만든다｜1월 23일 클로드 동영상 강좌",
+     "parts": [],
+     "badges": [],
+     "format": "쇼츠",
+     "views_list": null,
+     "views_text": null,
+     "views_exact": 585,
+     "is_live": false,
+     "published_at": "2026-12-22T16:44:05+09:00",
+     "url": "https://www.youtube.com/watch?v=Th7l1F25gWc",
+     "views": 585,
+     "views_exact_flag": true
+    },
+    {
+     "video_id": "dPeK5r9k5jQ",
+     "title": "[쏙쏙뉴스] 일주일에 6번 이웃과 저녁을? MBTI가 'I'인 사람도 괜찮을까?",
+     "parts": [],
+     "badges": [],
+     "format": "쇼츠",
+     "views_list": null,
+     "views_text": null,
+     "views_exact": 468,
+     "is_live": false,
+     "published_at": "2026-12-22T11:26:44+09:00",
+     "url": "https://www.youtube.com/watch?v=dPeK5r9k5jQ",
+     "views": 468,
+     "views_exact_flag": true
+    }
+   ],
+   "unverified": [],
+   "playboard": null,
+   "errors": [
+    "플레이보드 7일 수치 확인 불가"
+   ]
+  },
+  {
+   "name": "조선일보",
+   "path": "/@chosunmedia",
+   "channel_id": "UCdp4_yTBhQmB8E339Lafzow",
+   "subscribers": 1770000,
+   "subscribers_text": "구독자 177만명",
+   "counts": {
+    "일반": 12,
+    "쇼츠": 12,
+    "라이브": 2
+   },
+   "total": 26,
+   "capped": false,
+   "uploads": [
+    {
+     "video_id": "E5_uKP2xHP4",
+     "title": "[🔴LIVE]  박지원 \"李, 너무 멀리나가\"...李는 '레임덕' 전전긍긍 | 오늘 서울대·이대 총회 | \"민주당, 학생들로부터 아무것도 못 배워\" [흑백여의도]",
+     "parts": [
+      "15만",
+      "스트리밍 시간: 17시간 전"
+     ],
+     "badges": [
+      "1:49:29"
+     ],
+     "format": "라이브",
+     "views_list": 150000,
+     "views_text": "15만",
+     "url": "https://www.youtube.com/watch?v=E5_uKP2xHP4",
+     "views": 152322,
+     "views_exact_flag": true,
+     "views_exact": 152322,
+     "comments": 61
+    },
+    {
+     "video_id": "vU-4So8uYCw",
+     "title": "대학가 연쇄 '조희대 탄핵 반대 규탄 결의'에 거리 민심도 요동친다...\"현장 민심 진짜 뜨겁습니다\" [흑백여의도]",
+     "parts": [
+      "15만",
+      "13시간 전"
+     ],
+     "badges": [
+      "28:13"
+     ],
+     "format": "일반",
+     "views_list": 150000,
+     "views_text": "15만",
+     "url": "https://www.youtube.com/watch?v=vU-4So8uYCw",
+     "views": 159327,
+     "views_exact_flag": true,
+     "views_exact": 159327,
+     "comments": 163
+    },
+    {
+     "video_id": "zAAAGmFsvG0",
+     "title": "대학가 '탄핵 반대' 여론 쎄지자 '각종 방해공작' 난무? \"서울대·서강대·이대·전남대, 꼭 참고하세요\" [광쇼]",
+     "parts": [
+      "12만",
+      "12시간 전"
+     ],
+     "badges": [
+      "19:54"
+     ],
+     "format": "일반",
+     "views_list": 120000,
+     "views_text": "12만",
+     "url": "https://www.youtube.com/watch?v=zAAAGmFsvG0",
+     "views": 121785,
+     "views_exact_flag": true,
+     "views_exact": 121785,
+     "comments": 108
+    },
+    {
+     "video_id": "1ciLzgRqmP0",
+     "title": "조희대 측 각하 신청 직전 헌재서 나온 의미심장 해석? 대학생 5천 명 집결 예고까지..민주당 사면초가 [흑백여의도]",
+     "parts": [
+      "10만",
+      "13시간 전"
+     ],
+     "badges": [
+      "15:13"
+     ],
+     "format": "일반",
+     "views_list": 100000,
+     "views_text": "10만",
+     "url": "https://www.youtube.com/watch?v=1ciLzgRqmP0",
+     "views": 101843,
+     "views_exact_flag": true,
+     "views_exact": 101843,
+     "comments": 48
+    },
+    {
+     "video_id": "gshYvmkPikg",
+     "title": "[🔴광쇼 LIVE | 양은경·금태섭·신주호] (긴급) 민주당 '김제동 헌법재판관법' 만든다 | 대학가 압도적 '탄핵 규탄'...민주당 '집단 멘붕' | 조희대 가처분 인용 가능성",
+     "parts": [
+      "5.7만",
+      "스트리밍 시간: 20시간 전"
+     ],
+     "badges": [
+      "1:20:46"
+     ],
+     "format": "라이브",
+     "views_list": 57000,
+     "views_text": "5.7만",
+     "url": "https://www.youtube.com/watch?v=gshYvmkPikg",
+     "views": 57000,
+     "views_exact_flag": false
+    },
+    {
+     "video_id": "MT3vQqgKrjo",
+     "title": "대학가, 연이은 '압도적 탄핵 규탄'에 민주당 '멘붕 상태'? \"뭘 해야되는지 감도 못잡은 듯 보여\" [광쇼]",
+     "parts": [
+      "5.3만",
+      "15시간 전"
+     ],
+     "badges": [
+      "17:06"
+     ],
+     "format": "일반",
+     "views_list": 53000,
+     "views_text": "5.3만",
+     "url": "https://www.youtube.com/watch?v=MT3vQqgKrjo",
+     "views": 53000,
+     "views_exact_flag": false
+    },
+    {
+     "video_id": "U116qqJkYzE",
+     "title": "“지지율 10%대면 끝”이라는 박지원...20%만 돼도 이미 방법 없어” [흑백여의도]",
+     "parts": [],
+     "badges": [],
+     "format": "쇼츠",
+     "views_list": null,
+     "views_text": null,
+     "views_exact": 44632,
+     "is_live": false,
+     "published_at": "2026-12-22T17:13:21+09:00",
+     "url": "https://www.youtube.com/watch?v=U116qqJkYzE",
+     "views": 44632,
+     "views_exact_flag": true
+    },
+    {
+     "video_id": "VIgL_86dXQ0",
+     "title": "출처: 연세교육방송국 YBS [연세대 학생총회] 연세대 뒤흔든 학생의 일침 \"여기 3000명 중 극우는 저 한 명입니다. 이제 극우는 어떻게 생각하는지 조금 말씀드려도 될까요\"",
+     "parts": [],
+     "badges": [],
+     "format": "쇼츠",
+     "views_list": null,
+     "views_text": null,
+     "views_exact": 41850,
+     "is_live": false,
+     "published_at": "2026-12-22T13:43:12+09:00",
+     "url": "https://www.youtube.com/watch?v=VIgL_86dXQ0",
+     "views": 41850,
+     "views_exact_flag": true
+    },
+    {
+     "video_id": "4tfO8Uidu6w",
+     "title": "민주당 의원들, 李와 거리 두기 시작?...\"권력, 대통령부터 먼저 빠질 것\" [흑백여의도]",
+     "parts": [],
+     "badges": [],
+     "format": "쇼츠",
+     "views_list": null,
+     "views_text": null,
+     "views_exact": 23601,
+     "is_live": false,
+     "published_at": "2026-12-22T17:10:13+09:00",
+     "url": "https://www.youtube.com/watch?v=4tfO8Uidu6w",
+     "views": 23601,
+     "views_exact_flag": true
+    },
+    {
+     "video_id": "QaKP-DMMMrY",
+     "title": "[서울대 학생총회] 조희대 대법원장 탄핵 반대 설명에 '앞좌석 뒷좌석'이 등장한 이유",
+     "parts": [
+      "2.2만",
+      "9시간 전"
+     ],
+     "badges": [
+      "13:04"
+     ],
+     "format": "일반",
+     "views_list": 22000,
+     "views_text": "2.2만",
+     "url": "https://www.youtube.com/watch?v=QaKP-DMMMrY",
+     "views": 22000,
+     "views_exact_flag": false
+    },
+    {
+     "video_id": "dkpfw52qQuo",
+     "title": "출처: 연세교육방송국 YBS [연세대 학생총회] \"40년 전 이한열 선배처럼, 이제 우리가 민주주의 지킬 차례\"",
+     "parts": [],
+     "badges": [],
+     "format": "쇼츠",
+     "views_list": null,
+     "views_text": null,
+     "views_exact": 16357,
+     "is_live": false,
+     "published_at": "2026-12-22T10:44:14+09:00",
+     "url": "https://www.youtube.com/watch?v=dkpfw52qQuo",
+     "views": 16357,
+     "views_exact_flag": true
+    },
+    {
+     "video_id": "uMKWcfROHOc",
+     "title": "\"대학생 '탄핵 규탄' 이후...너도 나도 함께 분노\" #흑백여의도 #조선일보",
+     "parts": [],
+     "badges": [],
+     "format": "쇼츠",
+     "views_list": null,
+     "views_text": null,
+     "views_exact": 12853,
+     "is_live": false,
+     "published_at": "2026-12-22T17:08:34+09:00",
+     "url": "https://www.youtube.com/watch?v=uMKWcfROHOc",
+     "views": 12853,
+     "views_exact_flag": true
+    },
+    {
+     "video_id": "u0Wzad7pmT0",
+     "title": "李 대통령 모교 중앙대에서 그의 후배들에게 물었다",
+     "parts": [],
+     "badges": [],
+     "format": "쇼츠",
+     "views_list": null,
+     "views_text": null,
+     "views_exact": 12091,
+     "is_live": false,
+     "published_at": "2026-12-22T17:39:22+09:00",
+     "url": "https://www.youtube.com/watch?v=u0Wzad7pmT0",
+     "views": 12091,
+     "views_exact_flag": true
+    },
+    {
+     "video_id": "csfgICMDaeI",
+     "title": "[오늘무슨일] 한준호, 국회 본회의 첫 인사... 국힘 \"거짓말\" 일제히 외쳤다",
+     "parts": [
+      "8.7천",
+      "14시간 전"
+     ],
+     "badges": [
+      "0:58"
+     ],
+     "format": "일반",
+     "views_list": 8700,
+     "views_text": "8.7천",
+     "url": "https://www.youtube.com/watch?v=csfgICMDaeI",
+     "views": 8700,
+     "views_exact_flag": false
+    },
+    {
+     "video_id": "suN33LwLWzc",
+     "title": "양부남, \"자녀에 탄핵 설명\" 요구...\"가르치려 드는 고질병 또 도져\" [흑백여의도]",
+     "parts": [],
+     "badges": [],
+     "format": "쇼츠",
+     "views_list": null,
+     "views_text": null,
+     "views_exact": 8678,
+     "is_live": false,
+     "published_at": "2026-12-22T17:11:13+09:00",
+     "url": "https://www.youtube.com/watch?v=suN33LwLWzc",
+     "views": 8678,
+     "views_exact_flag": true
+    },
+    {
+     "video_id": "rGUcyAt2vhA",
+     "title": "[연세대 학생총회] \"40년 전 이한열 선배처럼, 이제 우리가 민주주의 지킬 차례\"",
+     "parts": [
+      "8.5천",
+      "22시간 전"
+     ],
+     "badges": [
+      "2:34"
+     ],
+     "format": "일반",
+     "views_list": 8500,
+     "views_text": "8.5천",
+     "url": "https://www.youtube.com/watch?v=rGUcyAt2vhA",
+     "views": 8500,
+     "views_exact_flag": false
+    },
+    {
+     "video_id": "0lNn2x0BjE0",
+     "title": "[서울대 학생총회] 조희대 대법원장 탄핵 반대 설명에 '앞좌석 뒷좌석'이 등장한 이유",
+     "parts": [],
+     "badges": [],
+     "format": "쇼츠",
+     "views_list": null,
+     "views_text": null,
+     "views_exact": 8202,
+     "is_live": false,
+     "published_at": "2026-12-23T01:06:07+09:00",
+     "url": "https://www.youtube.com/watch?v=0lNn2x0BjE0",
+     "views": 8202,
+     "views_exact_flag": true
+    },
+    {
+     "video_id": "hQCww2U2hqQ",
+     "title": "[서울대 학생총회] \"오늘 이 자리에 모인 우리가 박종철이고, 자랑스런 대한민국입니다\"",
+     "parts": [
+      "7.5천",
+      "7시간 전"
+     ],
+     "badges": [
+      "3:08"
+     ],
+     "format": "일반",
+     "views_list": 7500,
+     "views_text": "7.5천",
+     "url": "https://www.youtube.com/watch?v=hQCww2U2hqQ",
+     "views": 7500,
+     "views_exact_flag": false
+    },
+    {
+     "video_id": "0LTYZlnKQDQ",
+     "title": "[연세대 학생총회]  연세대 뒤흔든 학생의 일침 \"여기 3000명 중 극우는 저 한 명입니다. 이제 극우는 어떻게 생각하는지 조금 말씀드려도 될까요\"",
+     "parts": [
+      "7.3천",
+      "21시간 전"
+     ],
+     "badges": [
+      "4:50"
+     ],
+     "format": "일반",
+     "views_list": 7300,
+     "views_text": "7.3천",
+     "url": "https://www.youtube.com/watch?v=0LTYZlnKQDQ",
+     "views": 7300,
+     "views_exact_flag": false
+    },
+    {
+     "video_id": "PIKubw6UucU",
+     "title": "[서울대 학생총회] \"오늘 이 자리에 모인 우리가 박종철이고, 자랑스런 대한민국입니다\"",
+     "parts": [],
+     "badges": [],
+     "format": "쇼츠",
+     "views_list": null,
+     "views_text": null,
+     "views_exact": 6363,
+     "is_live": false,
+     "published_at": "2026-12-23T01:41:44+09:00",
+     "url": "https://www.youtube.com/watch?v=PIKubw6UucU",
+     "views": 6363,
+     "views_exact_flag": true
+    },
+    {
+     "video_id": "APfA29qwk6U",
+     "title": "\"우리도 거리로\" \"진영 싸움 승산있다\" 대학가 반발에 민주당의 진짜 속내는...? [광쇼]",
+     "parts": [
+      "4천",
+      "1시간 전"
+     ],
+     "badges": [
+      "12:31"
+     ],
+     "format": "일반",
+     "views_list": 4000,
+     "views_text": "4천",
+     "url": "https://www.youtube.com/watch?v=APfA29qwk6U",
+     "views": 4000,
+     "views_exact_flag": false
+    },
+    {
+     "video_id": "0JCmWFW4uME",
+     "title": "李, 12월에 꺼낸 50조 민생책...“신년 메시지를 왜 12월에?” [흑백여의도]",
+     "parts": [],
+     "badges": [],
+     "format": "쇼츠",
+     "views_list": null,
+     "views_text": null,
+     "views_exact": 3577,
+     "is_live": false,
+     "published_at": "2026-12-22T17:12:21+09:00",
+     "url": "https://www.youtube.com/watch?v=0JCmWFW4uME",
+     "views": 3577,
+     "views_exact_flag": true
+    },
+    {
+     "video_id": "mha89QktTEE",
+     "title": "연세대 6시간 밤샘 총회, 동이 틀 때까지 함께했습니다",
+     "parts": [],
+     "badges": [],
+     "format": "쇼츠",
+     "views_list": null,
+     "views_text": null,
+     "views_exact": 3543,
+     "is_live": false,
+     "published_at": "2026-12-22T15:25:44+09:00",
+     "url": "https://www.youtube.com/watch?v=mha89QktTEE",
+     "views": 3543,
+     "views_exact_flag": true
+    },
+    {
+     "video_id": "NseWFz6gbMc",
+     "title": "청소년학교, 찾아가는 인문 콘서트 - 배일환 교수의 ‘뷰티풀 클래식’ 3",
+     "parts": [
+      "1.8천",
+      "16시간 전"
+     ],
+     "badges": [
+      "17:01"
+     ],
+     "format": "일반",
+     "views_list": 1800,
+     "views_text": "1.8천",
+     "url": "https://www.youtube.com/watch?v=NseWFz6gbMc",
+     "views": 1800,
+     "views_exact_flag": false
+    },
+    {
+     "video_id": "Kw1TbPrRsco",
+     "title": "청소년학교, 찾아가는 인문 콘서트 - 김정아 러시아 문학박사의 ‘새벽에 쓴 도스토옙스키’ 강좌 3",
+     "parts": [
+      "1.7천",
+      "16시간 전"
+     ],
+     "badges": [
+      "19:58"
+     ],
+     "format": "일반",
+     "views_list": 1700,
+     "views_text": "1.7천",
+     "url": "https://www.youtube.com/watch?v=Kw1TbPrRsco",
+     "views": 1700,
+     "views_exact_flag": false
+    },
+    {
+     "video_id": "4Z9GPgoK-4A",
+     "title": "수많은 로케이션 소개팅? 여기서 난 이케아를 선택해 버려",
+     "parts": [],
+     "badges": [],
+     "format": "쇼츠",
+     "views_list": null,
+     "views_text": null,
+     "views_exact": 492,
+     "is_live": false,
+     "published_at": "2026-12-22T18:02:21+09:00",
+     "url": "https://www.youtube.com/watch?v=4Z9GPgoK-4A",
+     "views": 492,
+     "views_exact_flag": true
+    }
+   ],
+   "unverified": [],
+   "playboard": null,
+   "errors": [
+    "플레이보드 429 제한"
+   ]
+  },
+  {
+   "name": "중앙일보",
+   "path": "/@joongangilbo",
+   "channel_id": "UCH3mJ-nHxjjny2FJbJaqiDA",
+   "subscribers": 618000,
+   "subscribers_text": "구독자 61.8만명",
+   "counts": {
+    "일반": 1,
+    "쇼츠": 20,
+    "라이브": 1
+   },
+   "total": 22,
+   "capped": false,
+   "uploads": [
+    {
+     "video_id": "WzSIAKZHBZ8",
+     "title": "서울대 학생총회 개의…조희대 탄핵소추 규탄 논의",
+     "parts": [],
+     "badges": [],
+     "format": "쇼츠",
+     "views_list": null,
+     "views_text": null,
+     "views_exact": 19730,
+     "is_live": false,
+     "published_at": "2026-12-22T21:11:25+09:00",
+     "url": "https://www.youtube.com/watch?v=WzSIAKZHBZ8",
+     "views": 19730,
+     "views_exact_flag": true
+    },
+    {
+     "video_id": "TzDB5dXDnTI",
+     "title": "[라이브] 오세훈 출연...'탄핵 정국' 보수 결집 될까 | ‘대통령 모교’ 중앙대도 ‘조희대 탄핵 부당’ 결론 [불편한 여의도 110회]",
+     "parts": [
+      "1.4만",
+      "스트리밍 시간: 21시간 전"
+     ],
+     "badges": [
+      "2:12:25"
+     ],
+     "format": "라이브",
+     "views_list": 14000,
+     "views_text": "1.4만",
+     "url": "https://www.youtube.com/watch?v=TzDB5dXDnTI",
+     "views": 14000,
+     "views_exact_flag": false
+    },
+    {
+     "video_id": "DisJ2r486Bs",
+     "title": "오세훈 \"한동훈 복당, 법으로 안 돼...책임의 몫 있어\" | 불편한 여의도",
+     "parts": [],
+     "badges": [],
+     "format": "쇼츠",
+     "views_list": null,
+     "views_text": null,
+     "views_exact": 13878,
+     "is_live": false,
+     "published_at": "2026-12-22T15:41:02+09:00",
+     "url": "https://www.youtube.com/watch?v=DisJ2r486Bs",
+     "views": 13878,
+     "views_exact_flag": true
+    },
+    {
+     "video_id": "eHEuvtV7d7c",
+     "title": "오세훈 \"이 대통령, 말할 기회 안 줘\"",
+     "parts": [],
+     "badges": [],
+     "format": "쇼츠",
+     "views_list": null,
+     "views_text": null,
+     "views_exact": 13492,
+     "is_live": false,
+     "published_at": "2026-12-22T17:12:52+09:00",
+     "url": "https://www.youtube.com/watch?v=eHEuvtV7d7c",
+     "views": 13492,
+     "views_exact_flag": true
+    },
+    {
+     "video_id": "JuN-jI8RVt0",
+     "title": "서울대 학생총회서 ‘대법원장 탄핵 규탄’ 결의안 가결…찬성률 95.9%",
+     "parts": [],
+     "badges": [],
+     "format": "쇼츠",
+     "views_list": null,
+     "views_text": null,
+     "views_exact": 8987,
+     "is_live": false,
+     "published_at": "2026-12-23T00:56:31+09:00",
+     "url": "https://www.youtube.com/watch?v=JuN-jI8RVt0",
+     "views": 8987,
+     "views_exact_flag": true
+    },
+    {
+     "video_id": "9XhovF5HfMQ",
+     "title": "“다음 세대도 우리 기억할 것”…밤 꼬박 새운 연세대 ‘조희대 탄핵소추 규탄’",
+     "parts": [],
+     "badges": [],
+     "format": "쇼츠",
+     "views_list": null,
+     "views_text": null,
+     "views_exact": 5116,
+     "is_live": false,
+     "published_at": "2026-12-22T10:00:24+09:00",
+     "url": "https://www.youtube.com/watch?v=9XhovF5HfMQ",
+     "views": 5116,
+     "views_exact_flag": true
+    },
+    {
+     "video_id": "vRNjct0zuuI",
+     "title": "한준호, 국무회의서 적극 발언 \"재원 7500억 있다\"",
+     "parts": [],
+     "badges": [],
+     "format": "쇼츠",
+     "views_list": null,
+     "views_text": null,
+     "views_exact": 2206,
+     "is_live": false,
+     "published_at": "2026-12-22T15:35:12+09:00",
+     "url": "https://www.youtube.com/watch?v=vRNjct0zuuI",
+     "views": 2206,
+     "views_exact_flag": true
+    },
+    {
+     "video_id": "e5B_IWskcss",
+     "title": "오세훈 \"대법원 장악 이미 이뤄져...불안감→집착→탄핵으로\" | 불편한 여의도",
+     "parts": [],
+     "badges": [],
+     "format": "쇼츠",
+     "views_list": null,
+     "views_text": null,
+     "views_exact": 2095,
+     "is_live": false,
+     "published_at": "2026-12-22T15:31:29+09:00",
+     "url": "https://www.youtube.com/watch?v=e5B_IWskcss",
+     "views": 2095,
+     "views_exact_flag": true
+    },
+    {
+     "video_id": "6OXs4GTfbqw",
+     "title": "오세훈 \"장동혁, 전대 룰 안 바꿀 것...당에 경도된 비율 바꿔야\" | 불편한 여의도",
+     "parts": [],
+     "badges": [],
+     "format": "쇼츠",
+     "views_list": null,
+     "views_text": null,
+     "views_exact": 1398,
+     "is_live": false,
+     "published_at": "2026-12-22T15:42:30+09:00",
+     "url": "https://www.youtube.com/watch?v=6OXs4GTfbqw",
+     "views": 1398,
+     "views_exact_flag": true
+    },
+    {
+     "video_id": "Nkvid8m4Ua0",
+     "title": "국민의힘, 한준호 면전서 “거짓말! 거짓말!”",
+     "parts": [],
+     "badges": [],
+     "format": "쇼츠",
+     "views_list": null,
+     "views_text": null,
+     "views_exact": 1090,
+     "is_live": false,
+     "published_at": "2026-12-22T16:30:52+09:00",
+     "url": "https://www.youtube.com/watch?v=Nkvid8m4Ua0",
+     "views": 1090,
+     "views_exact_flag": true
+    },
+    {
+     "video_id": "fKsgOw3nBq0",
+     "title": "오세훈 \"한국은행 지방 이전? 엘리트 직원들 퇴직할 것\" | 불편한 여의도",
+     "parts": [],
+     "badges": [],
+     "format": "쇼츠",
+     "views_list": null,
+     "views_text": null,
+     "views_exact": 787,
+     "is_live": false,
+     "published_at": "2026-12-22T15:38:58+09:00",
+     "url": "https://www.youtube.com/watch?v=fKsgOw3nBq0",
+     "views": 787,
+     "views_exact_flag": true
+    },
+    {
+     "video_id": "7c3VSJXO5g0",
+     "title": "[RISING LAWYER] 법조계의 다음 얼굴들",
+     "parts": [
+      "737",
+      "21시간 전"
+     ],
+     "badges": [
+      "1:31"
+     ],
+     "format": "일반",
+     "views_list": 737,
+     "views_text": "737",
+     "url": "https://www.youtube.com/watch?v=7c3VSJXO5g0",
+     "views": 737,
+     "views_exact_flag": false
+    },
+    {
+     "video_id": "8TAaE05A3u8",
+     "title": "이재명 대통령 “전월세 씨 안 말랐다…물량 오히려 늘고 있어”",
+     "parts": [],
+     "badges": [],
+     "format": "쇼츠",
+     "views_list": null,
+     "views_text": null,
+     "views_exact": 591,
+     "is_live": false,
+     "published_at": "2026-12-22T16:25:32+09:00",
+     "url": "https://www.youtube.com/watch?v=8TAaE05A3u8",
+     "views": 591,
+     "views_exact_flag": true
+    },
+    {
+     "video_id": "uNpmDmy-o8w",
+     "title": "\"성적 맘에 안 들면 교수 바꾸면 돼\"…전국 대학가 '조희대 탄핵 규탄' 확산",
+     "parts": [],
+     "badges": [],
+     "format": "쇼츠",
+     "views_list": null,
+     "views_text": null,
+     "views_exact": 499,
+     "is_live": false,
+     "published_at": "2026-12-22T16:59:59+09:00",
+     "url": "https://www.youtube.com/watch?v=uNpmDmy-o8w",
+     "views": 499,
+     "views_exact_flag": true
+    },
+    {
+     "video_id": "V7ig4neY8_w",
+     "title": "조희대 탄핵안 처리 뒤 첫 본회의…고성·욕설 아수라장",
+     "parts": [],
+     "badges": [],
+     "format": "쇼츠",
+     "views_list": null,
+     "views_text": null,
+     "views_exact": 446,
+     "is_live": false,
+     "published_at": "2026-12-22T19:10:16+09:00",
+     "url": "https://www.youtube.com/watch?v=V7ig4neY8_w",
+     "views": 446,
+     "views_exact_flag": true
+    },
+    {
+     "video_id": "ITKX7qenTaI",
+     "title": "\"국민이 키워주신 공공재...이제 개인 오세훈은 없다\" | 불편한 여의도",
+     "parts": [],
+     "badges": [],
+     "format": "쇼츠",
+     "views_list": null,
+     "views_text": null,
+     "views_exact": 385,
+     "is_live": false,
+     "published_at": "2026-12-22T15:44:27+09:00",
+     "url": "https://www.youtube.com/watch?v=ITKX7qenTaI",
+     "views": 385,
+     "views_exact_flag": true
+    },
+    {
+     "video_id": "9P01G5jx-i4",
+     "title": "“일주일 단위로 보고하라” 이 대통령, 태양광 확대 속도전 주문",
+     "parts": [],
+     "badges": [],
+     "format": "쇼츠",
+     "views_list": null,
+     "views_text": null,
+     "views_exact": 327,
+     "is_live": false,
+     "published_at": "2026-12-22T17:14:52+09:00",
+     "url": "https://www.youtube.com/watch?v=9P01G5jx-i4",
+     "views": 327,
+     "views_exact_flag": true
+    },
+    {
+     "video_id": "MpH9CkpxBBs",
+     "title": "오세훈 \"한준호, 조국보단 오래가도 빠른 시일 내 정리될 것\" | 불편한 여의도",
+     "parts": [],
+     "badges": [],
+     "format": "쇼츠",
+     "views_list": null,
+     "views_text": null,
+     "views_exact": 277,
+     "is_live": false,
+     "published_at": "2026-12-22T15:35:35+09:00",
+     "url": "https://www.youtube.com/watch?v=MpH9CkpxBBs",
+     "views": 277,
+     "views_exact_flag": true
+    },
+    {
+     "video_id": "rzuNOVhYJi8",
+     "title": "이재명 \"반도체, 오늘날 대체 불가 대한민국 상징\"",
+     "parts": [],
+     "badges": [],
+     "format": "쇼츠",
+     "views_list": null,
+     "views_text": null,
+     "views_exact": 180,
+     "is_live": false,
+     "published_at": "2026-12-22T14:41:25+09:00",
+     "url": "https://www.youtube.com/watch?v=rzuNOVhYJi8",
+     "views": 180,
+     "views_exact_flag": true
+    },
+    {
+     "video_id": "9NVKLRGbJ-0",
+     "title": "김민석 \"학생들 원하는 방식으로 만나 소통 희망\"",
+     "parts": [],
+     "badges": [],
+     "format": "쇼츠",
+     "views_list": null,
+     "views_text": null,
+     "views_exact": 173,
+     "is_live": false,
+     "published_at": "2026-12-22T11:04:47+09:00",
+     "url": "https://www.youtube.com/watch?v=9NVKLRGbJ-0",
+     "views": 173,
+     "views_exact_flag": true
+    },
+    {
+     "video_id": "l8bQGg5qGu8",
+     "title": "“방학엔 학원 끊고 이곳” 사별한 엄마, 의사·변호사 키운 법ㅣ뉴스페어링",
+     "parts": [],
+     "badges": [],
+     "format": "쇼츠",
+     "views_list": null,
+     "views_text": null,
+     "views_exact": 131,
+     "is_live": false,
+     "published_at": "2026-12-23T05:00:33+09:00",
+     "url": "https://www.youtube.com/watch?v=l8bQGg5qGu8",
+     "views": 131,
+     "views_exact_flag": true
+    },
+    {
+     "video_id": "eL1r0AsuMf0",
+     "title": "오세훈 \"새로운 세대 탄생하는 중...민주당 대가 치를 것\" | 불편한 여의도",
+     "parts": [],
+     "badges": [],
+     "format": "쇼츠",
+     "views_list": null,
+     "views_text": null,
+     "views_exact": 109,
+     "is_live": false,
+     "published_at": "2026-12-22T15:34:10+09:00",
+     "url": "https://www.youtube.com/watch?v=eL1r0AsuMf0",
+     "views": 109,
+     "views_exact_flag": true
+    }
+   ],
+   "unverified": [],
+   "playboard": null,
+   "errors": [
+    "플레이보드 429 제한으로 조회 중단"
+   ]
+  },
+  {
+   "name": "동아일보",
+   "path": "/@donga-ilbo",
+   "channel_id": "UCnHyx6H7fhKfUoAAaVGYvxQ",
+   "subscribers": 160000,
+   "subscribers_text": "구독자 16만명",
+   "counts": {
+    "일반": 4,
+    "쇼츠": 19,
+    "라이브": 1
+   },
+   "total": 24,
+   "capped": false,
+   "uploads": [
+    {
+     "video_id": "WkAvbrkcYq8",
+     "title": "보수 통합 요청에 “흙탕물 못 넣는다”는 장동혁...“한동훈이 흙탕물이면 장동혁은 후쿠시마 처리수” (조응천, 김경율) 🔥황형준의 법정모독",
+     "parts": [
+      "8.6만",
+      "15시간 전"
+     ],
+     "badges": [
+      "14:03"
+     ],
+     "format": "일반",
+     "views_list": 86000,
+     "views_text": "8.6만",
+     "url": "https://www.youtube.com/watch?v=WkAvbrkcYq8",
+     "views": 86000,
+     "views_exact_flag": false
+    },
+    {
+     "video_id": "LYI-pvz3i2A",
+     "title": "“삼권분립 다리 부러뜨려 놓고 성장통?” “국민염장 울화통!!” (조응천, 김경율) 🔥황형준의 법정모독",
+     "parts": [
+      "5.6만",
+      "15시간 전"
+     ],
+     "badges": [
+      "28:28"
+     ],
+     "format": "일반",
+     "views_list": 56000,
+     "views_text": "5.6만",
+     "url": "https://www.youtube.com/watch?v=LYI-pvz3i2A",
+     "views": 56000,
+     "views_exact_flag": false
+    },
+    {
+     "video_id": "e556afTdIOc",
+     "title": "🔴LIVE🔴 한준호, 지지율 하락 질문에 침묵...李모교 후배들의 뼈 아픈 질문 “대통령 동문께 묻습니다” (황형준 기자, 조응천 전 국회의원, 김경율 전 국민의힘 비상대책위원)",
+     "parts": [
+      "3만",
+      "스트리밍 시간: 21시간 전"
+     ],
+     "badges": [
+      "1:22:11"
+     ],
+     "format": "라이브",
+     "views_list": 30000,
+     "views_text": "3만",
+     "url": "https://www.youtube.com/watch?v=e556afTdIOc",
+     "views": 30000,
+     "views_exact_flag": false
+    },
+    {
+     "video_id": "8WBxM-dw4No",
+     "title": "독일은 침체, 프랑스는 빚더미... 위기의 유럽, 정말 몰락할까?  [머니가이드 Ep.59-1 강유덕]",
+     "parts": [
+      "1.9만",
+      "13시간 전"
+     ],
+     "badges": [
+      "36:46"
+     ],
+     "format": "일반",
+     "views_list": 19000,
+     "views_text": "1.9만",
+     "url": "https://www.youtube.com/watch?v=8WBxM-dw4No",
+     "views": 19000,
+     "views_exact_flag": false
+    },
+    {
+     "video_id": "W79XqhqepkI",
+     "title": "한준호 SNS 비공개로 과거 세탁? “5500만 국민 중 몇 명은 다 캡처 떠놓지 않았겠나” (조응천, 김경율) 🔥황형준의 법정모독",
+     "parts": [
+      "1.4만",
+      "15시간 전"
+     ],
+     "badges": [
+      "18:44"
+     ],
+     "format": "일반",
+     "views_list": 14000,
+     "views_text": "1.4만",
+     "url": "https://www.youtube.com/watch?v=W79XqhqepkI",
+     "views": 14000,
+     "views_exact_flag": false
+    },
+    {
+     "video_id": "rod5qj2KmUo",
+     "title": "김민석, 대학생 국회행진 전날...  “학생들 원하는 방식으로 소통”",
+     "parts": [],
+     "badges": [],
+     "format": "쇼츠",
+     "views_list": null,
+     "views_text": null,
+     "views_exact": 4926,
+     "is_live": false,
+     "published_at": "2026-12-22T16:48:47+09:00",
+     "url": "https://www.youtube.com/watch?v=rod5qj2KmUo",
+     "views": 4926,
+     "views_exact_flag": true
+    },
+    {
+     "video_id": "-XOfr5vSOYw",
+     "title": "한준호, 李 귀국 행사 불참 이유? \"공항서 국회까지 3시간 넘게 걸리나\"",
+     "parts": [],
+     "badges": [],
+     "format": "쇼츠",
+     "views_list": null,
+     "views_text": null,
+     "views_exact": 3337,
+     "is_live": false,
+     "published_at": "2026-12-22T17:04:56+09:00",
+     "url": "https://www.youtube.com/watch?v=-XOfr5vSOYw",
+     "views": 3337,
+     "views_exact_flag": true
+    },
+    {
+     "video_id": "1FHGiV76rWY",
+     "title": "학생 만나겠다는 김민석 \"탄핵 취하 정도 돼야 만나줄까 말까\"",
+     "parts": [],
+     "badges": [],
+     "format": "쇼츠",
+     "views_list": null,
+     "views_text": null,
+     "views_exact": 2545,
+     "is_live": false,
+     "published_at": "2026-12-22T17:05:44+09:00",
+     "url": "https://www.youtube.com/watch?v=1FHGiV76rWY",
+     "views": 2545,
+     "views_exact_flag": true
+    },
+    {
+     "video_id": "zKy6ruqRBss",
+     "title": "\"야옹\" 한 번에 82.7 데시벨...기네스북 오른 고양이",
+     "parts": [],
+     "badges": [],
+     "format": "쇼츠",
+     "views_list": null,
+     "views_text": null,
+     "views_exact": 2349,
+     "is_live": false,
+     "published_at": "2026-12-22T17:03:51+09:00",
+     "url": "https://www.youtube.com/watch?v=zKy6ruqRBss",
+     "views": 2349,
+     "views_exact_flag": true
+    },
+    {
+     "video_id": "h916CcZJHUk",
+     "title": "김민석 버티려면 \"장동혁을 배우든지\"",
+     "parts": [],
+     "badges": [],
+     "format": "쇼츠",
+     "views_list": null,
+     "views_text": null,
+     "views_exact": 1472,
+     "is_live": false,
+     "published_at": "2026-12-22T17:05:38+09:00",
+     "url": "https://www.youtube.com/watch?v=h916CcZJHUk",
+     "views": 1472,
+     "views_exact_flag": true
+    },
+    {
+     "video_id": "QF48c_GlIJI",
+     "title": "“국힘, 행안위서 물고 늘어져 ‘한준호 박제’를 시켰어야지”",
+     "parts": [],
+     "badges": [],
+     "format": "쇼츠",
+     "views_list": null,
+     "views_text": null,
+     "views_exact": 1342,
+     "is_live": false,
+     "published_at": "2026-12-22T17:05:15+09:00",
+     "url": "https://www.youtube.com/watch?v=QF48c_GlIJI",
+     "views": 1342,
+     "views_exact_flag": true
+    },
+    {
+     "video_id": "bMH_mdiCXCQ",
+     "title": "\"사법부 다리 부러뜨려 놓고 그게 성장통?\"",
+     "parts": [],
+     "badges": [],
+     "format": "쇼츠",
+     "views_list": null,
+     "views_text": null,
+     "views_exact": 1308,
+     "is_live": false,
+     "published_at": "2026-12-22T17:05:24+09:00",
+     "url": "https://www.youtube.com/watch?v=bMH_mdiCXCQ",
+     "views": 1308,
+     "views_exact_flag": true
+    },
+    {
+     "video_id": "Nqu7s-fCihs",
+     "title": "덫에 걸린 김민석? 김경율 \"걸린 놈도 바보죠\"",
+     "parts": [],
+     "badges": [],
+     "format": "쇼츠",
+     "views_list": null,
+     "views_text": null,
+     "views_exact": 1260,
+     "is_live": false,
+     "published_at": "2026-12-22T17:05:32+09:00",
+     "url": "https://www.youtube.com/watch?v=Nqu7s-fCihs",
+     "views": 1260,
+     "views_exact_flag": true
+    },
+    {
+     "video_id": "oXNx_4lQEzQ",
+     "title": "李 부정평가 '인사' 7%→25% 조응천 \"한준호밖에 없죠\"",
+     "parts": [],
+     "badges": [],
+     "format": "쇼츠",
+     "views_list": null,
+     "views_text": null,
+     "views_exact": 1228,
+     "is_live": false,
+     "published_at": "2026-12-22T17:05:05+09:00",
+     "url": "https://www.youtube.com/watch?v=oXNx_4lQEzQ",
+     "views": 1228,
+     "views_exact_flag": true
+    },
+    {
+     "video_id": "B23BUOFHxdY",
+     "title": "\"도둑이야!\"...생방송 중 벌어진 황당한 날치기",
+     "parts": [],
+     "badges": [],
+     "format": "쇼츠",
+     "views_list": null,
+     "views_text": null,
+     "views_exact": 924,
+     "is_live": false,
+     "published_at": "2026-12-22T15:46:19+09:00",
+     "url": "https://www.youtube.com/watch?v=B23BUOFHxdY",
+     "views": 924,
+     "views_exact_flag": true
+    },
+    {
+     "video_id": "UYa4CbPiZTw",
+     "title": "조응천 일침 \"한동훈이 흙탕물이면 장동혁은 핵폐기물 처리수\"",
+     "parts": [],
+     "badges": [],
+     "format": "쇼츠",
+     "views_list": null,
+     "views_text": null,
+     "views_exact": 798,
+     "is_live": false,
+     "published_at": "2026-12-22T17:05:59+09:00",
+     "url": "https://www.youtube.com/watch?v=UYa4CbPiZTw",
+     "views": 798,
+     "views_exact_flag": true
+    },
+    {
+     "video_id": "zAobiCrc6Hk",
+     "title": "들불처럼 번지는 曺탄핵 규탄…내일 23개대 총궐기",
+     "parts": [],
+     "badges": [],
+     "format": "쇼츠",
+     "views_list": null,
+     "views_text": null,
+     "views_exact": 411,
+     "is_live": false,
+     "published_at": "2026-12-22T17:09:16+09:00",
+     "url": "https://www.youtube.com/watch?v=zAobiCrc6Hk",
+     "views": 411,
+     "views_exact_flag": true
+    },
+    {
+     "video_id": "BY-9aG_zrEg",
+     "title": "조응천이 본 국힘 '재선충 바이러스' \"국힘 최대 계파는 관망파\"",
+     "parts": [],
+     "badges": [],
+     "format": "쇼츠",
+     "views_list": null,
+     "views_text": null,
+     "views_exact": 207,
+     "is_live": false,
+     "published_at": "2026-12-22T17:06:37+09:00",
+     "url": "https://www.youtube.com/watch?v=BY-9aG_zrEg",
+     "views": 207,
+     "views_exact_flag": true
+    },
+    {
+     "video_id": "YJRAsFInRTo",
+     "title": "한준호 SNS 비공개? “누군가 다 캡처 떠놨을 수도”",
+     "parts": [],
+     "badges": [],
+     "format": "쇼츠",
+     "views_list": null,
+     "views_text": null,
+     "views_exact": 177,
+     "is_live": false,
+     "published_at": "2026-12-22T17:06:14+09:00",
+     "url": "https://www.youtube.com/watch?v=YJRAsFInRTo",
+     "views": 177,
+     "views_exact_flag": true
+    },
+    {
+     "video_id": "1rQSsyLk8Jc",
+     "title": "“김민석의 성장통? 국민염장 울화통!!!”",
+     "parts": [],
+     "badges": [],
+     "format": "쇼츠",
+     "views_list": null,
+     "views_text": null,
+     "views_exact": 174,
+     "is_live": false,
+     "published_at": "2026-12-22T17:06:22+09:00",
+     "url": "https://www.youtube.com/watch?v=1rQSsyLk8Jc",
+     "views": 174,
+     "views_exact_flag": true
+    },
+    {
+     "video_id": "EqZuUaFXsfg",
+     "title": "김민석, 뒤통수 맞았나? 조응천 \"끙끙 앓다가 길을 잃어\"",
+     "parts": [],
+     "badges": [],
+     "format": "쇼츠",
+     "views_list": null,
+     "views_text": null,
+     "views_exact": 78,
+     "is_live": false,
+     "published_at": "2026-12-22T17:06:30+09:00",
+     "url": "https://www.youtube.com/watch?v=EqZuUaFXsfg",
+     "views": 78,
+     "views_exact_flag": true
+    },
+    {
+     "video_id": "7UPTw-vjsy8",
+     "title": "“한준호, 100일의 약속? 100일의 거짓말 될 것”",
+     "parts": [],
+     "badges": [],
+     "format": "쇼츠",
+     "views_list": null,
+     "views_text": null,
+     "views_exact": 70,
+     "is_live": false,
+     "published_at": "2026-12-22T17:06:10+09:00",
+     "url": "https://www.youtube.com/watch?v=7UPTw-vjsy8",
+     "views": 70,
+     "views_exact_flag": true
+    },
+    {
+     "video_id": "BcBbmXEG_7g",
+     "title": "북유럽보다 복지에 돈 더 쓰는 나라? | 2026.12.15 촬영본",
+     "parts": [],
+     "badges": [],
+     "format": "쇼츠",
+     "views_list": null,
+     "views_text": null,
+     "views_exact": 4,
+     "is_live": false,
+     "published_at": "2026-12-23T06:00:30+09:00",
+     "url": "https://www.youtube.com/watch?v=BcBbmXEG_7g",
+     "views": 4,
+     "views_exact_flag": true
+    },
+    {
+     "video_id": "5w2zQfUBHJ0",
+     "title": "독일 완성차 3사 흔들리면 독일 전체가 무너진다? | 2026.12.15 촬영본",
+     "parts": [],
+     "badges": [],
+     "format": "쇼츠",
+     "views_list": null,
+     "views_text": null,
+     "views_exact": 2,
+     "is_live": false,
+     "published_at": "2026-12-23T07:00:09+09:00",
+     "url": "https://www.youtube.com/watch?v=5w2zQfUBHJ0",
+     "views": 2,
+     "views_exact_flag": true
+    }
+   ],
+   "unverified": [],
+   "playboard": null,
+   "errors": [
+    "플레이보드 429 제한으로 조회 중단"
+   ]
+  },
+  {
+   "name": "한겨레TV",
+   "path": "/user/hanitv",
+   "channel_id": "UCugbqfMO94F9guLEb6Olb2A",
+   "subscribers": 984000,
+   "subscribers_text": "구독자 98.4만명",
+   "counts": {
+    "일반": 7,
+    "쇼츠": 6,
+    "라이브": 2
+   },
+   "total": 15,
+   "capped": false,
+   "uploads": [
+    {
+     "video_id": "ZLkSJ21WVBI",
+     "title": "한미 정상회담 ‘홀대’ 내막?! #뉴스다이브 #한미정상회담 #트럼프 #이재명대통령",
+     "parts": [],
+     "badges": [],
+     "format": "쇼츠",
+     "views_list": null,
+     "views_text": null,
+     "views_exact": 206333,
+     "is_live": false,
+     "published_at": "2026-12-22T13:48:38+09:00",
+     "url": "https://www.youtube.com/watch?v=ZLkSJ21WVBI",
+     "views": 206333,
+     "views_exact_flag": true,
+     "comments": 86
+    },
+    {
+     "video_id": "9td0lVvTWtA",
+     "title": "‘조희대 답변서’ 핵심 분석/연세대 교수가 체감한 대학 민심은?/최민희 징계 확정, ‘민주당 내홍’ 돌파구 있나 (김완,김정환,오창익,서영지)[하어영의 뉴스 다이브]",
+     "parts": [
+      "5.3만",
+      "스트리밍 시간: 16시간 전"
+     ],
+     "badges": [
+      "1:38:51"
+     ],
+     "format": "라이브",
+     "views_list": 53000,
+     "views_text": "5.3만",
+     "url": "https://www.youtube.com/watch?v=9td0lVvTWtA",
+     "views": 53000,
+     "views_exact_flag": false
+    },
+    {
+     "video_id": "TdyS9vCclXU",
+     "title": "정청래 “최민희 2년이면 김민석은 20년”계파 갈등 확전/조희대 쪽,“탄핵소추 위헌·직무정지 효력 정지” 주장/공공기관 이전 발표 D-1(하어영,장윤미,이춘재)[송채경화의 뷰리핑]",
+     "parts": [
+      "3.5만",
+      "스트리밍 시간: 21시간 전"
+     ],
+     "badges": [
+      "2:27:45"
+     ],
+     "format": "라이브",
+     "views_list": 35000,
+     "views_text": "3.5만",
+     "url": "https://www.youtube.com/watch?v=TdyS9vCclXU",
+     "views": 35000,
+     "views_exact_flag": false
+    },
+    {
+     "video_id": "W_js-9ikfOs",
+     "title": "“남은 건 ‘어딜 감히’ 뿐” 하어영 직격! 김용민·노경필 충돌에 “대찬스 날렸다”(하어영,장윤미,이춘재)ㅣ송채경화의 뷰리핑 1222 클립3",
+     "parts": [
+      "3.2만",
+      "17시간 전"
+     ],
+     "badges": [
+      "25:31"
+     ],
+     "format": "일반",
+     "views_list": 32000,
+     "views_text": "3.2만",
+     "url": "https://www.youtube.com/watch?v=W_js-9ikfOs",
+     "views": 32000,
+     "views_exact_flag": false
+    },
+    {
+     "video_id": "BivX8V7fc4g",
+     "title": "“트럼프, 김정은 정말 만나고 싶어 하더라”/서영지 기자, 전혀 예상 못 했던 답변은?! 직접 듣는 한미 정상회담 취재썰! (서영지)|하어영의 뉴스 다이브 1222 클립4",
+     "parts": [
+      "2.8만",
+      "10시간 전"
+     ],
+     "badges": [
+      "16:04"
+     ],
+     "format": "일반",
+     "views_list": 28000,
+     "views_text": "2.8만",
+     "url": "https://www.youtube.com/watch?v=BivX8V7fc4g",
+     "views": 28000,
+     "views_exact_flag": false
+    },
+    {
+     "video_id": "YnHpBtyfBEg",
+     "title": "김정환 “노경필, 자료 요구가 직권남용? 잘못된 표현”/조희대 ‘초호화 대리인단’에 오창익 “조희대답다” (김완,김정환,오창익)|하어영의 뉴스 다이브 1222 클립3",
+     "parts": [
+      "2.8만",
+      "10시간 전"
+     ],
+     "badges": [
+      "20:46"
+     ],
+     "format": "일반",
+     "views_list": 28000,
+     "views_text": "2.8만",
+     "url": "https://www.youtube.com/watch?v=YnHpBtyfBEg",
+     "views": 28000,
+     "views_exact_flag": false
+    },
+    {
+     "video_id": "TjeCWsApHfo",
+     "title": "김완 “계파 수장은 전대 불복, 최고위원은 징계 불복”...최민희 당원권 정지 2년 확정에 울먹인 정청래 (김완,김정환,오창익)|하어영의 뉴스 다이브 1222 클립1",
+     "parts": [
+      "1.5만",
+      "13시간 전"
+     ],
+     "badges": [
+      "20:04"
+     ],
+     "format": "일반",
+     "views_list": 15000,
+     "views_text": "1.5만",
+     "url": "https://www.youtube.com/watch?v=TjeCWsApHfo",
+     "views": 15000,
+     "views_exact_flag": false
+    },
+    {
+     "video_id": "IR_95oFD9C4",
+     "title": "정청래 ‘권력 횡포’ 발언 “징계 갈 수위로...” #뷰리핑 #최민희 #정청래 #김민석",
+     "parts": [],
+     "badges": [],
+     "format": "쇼츠",
+     "views_list": null,
+     "views_text": null,
+     "views_exact": 13430,
+     "is_live": false,
+     "published_at": "2026-12-22T17:00:16+09:00",
+     "url": "https://www.youtube.com/watch?v=IR_95oFD9C4",
+     "views": 13430,
+     "views_exact_flag": true
+    },
+    {
+     "video_id": "Cm7JKPEjS6I",
+     "title": "김완 “지금 민주당, ‘공천받으면 되긴 하냐’는 질문 나와”/오창익 “김민석·정청래·최민희 내후년 총선에서 다 물러나야” (김완,김정환,오창익)|하어영의 뉴스다이브 1222 클립2",
+     "parts": [
+      "9.3천",
+      "12시간 전"
+     ],
+     "badges": [
+      "12:02"
+     ],
+     "format": "일반",
+     "views_list": 9300,
+     "views_text": "9.3천",
+     "url": "https://www.youtube.com/watch?v=Cm7JKPEjS6I",
+     "views": 9300,
+     "views_exact_flag": false
+    },
+    {
+     "video_id": "Ai-5_grltF0",
+     "title": "“취재해 봐도 딱히 방법 없어...학생들 나타날지 의문” 하어영, 30개 대학 총궐기 앞둔 민주당에 쓴소리(하어영,장윤미)ㅣ송채경화의 뷰리핑 1222 클립2",
+     "parts": [
+      "9.2천",
+      "18시간 전"
+     ],
+     "badges": [
+      "22:21"
+     ],
+     "format": "일반",
+     "views_list": 9200,
+     "views_text": "9.2천",
+     "url": "https://www.youtube.com/watch?v=Ai-5_grltF0",
+     "views": 9200,
+     "views_exact_flag": false
+    },
+    {
+     "video_id": "QS_aqeCzeSg",
+     "title": "“누구는 2년 누구는 20년 말할 처지 아냐” 하어영, 정청래 발언에 일침...장윤미 “당대표 징계, 민주당 얻는 실익 무엇?”(하어영,장윤미)ㅣ송채경화의 뷰리핑 1222 클립1",
+     "parts": [
+      "8.8천",
+      "19시간 전"
+     ],
+     "badges": [
+      "17:45"
+     ],
+     "format": "일반",
+     "views_list": 8800,
+     "views_text": "8.8천",
+     "url": "https://www.youtube.com/watch?v=QS_aqeCzeSg",
+     "views": 8800,
+     "views_exact_flag": false
+    },
+    {
+     "video_id": "d7wk9aVEmZc",
+     "title": "“대통령님!!” 이건 샤라웃 해야! #뉴스다이브 #이재명 #트럼프 #한미회담",
+     "parts": [],
+     "badges": [],
+     "format": "쇼츠",
+     "views_list": null,
+     "views_text": null,
+     "views_exact": 6513,
+     "is_live": false,
+     "published_at": "2026-12-22T13:48:35+09:00",
+     "url": "https://www.youtube.com/watch?v=d7wk9aVEmZc",
+     "views": 6513,
+     "views_exact_flag": true
+    },
+    {
+     "video_id": "KrQW3eo7nRI",
+     "title": "“민주당의 ‘어른’들이 사라졌다” #뉴스다이브 #대통령지지율 #민주당 #한준호",
+     "parts": [],
+     "badges": [],
+     "format": "쇼츠",
+     "views_list": null,
+     "views_text": null,
+     "views_exact": 3337,
+     "is_live": false,
+     "published_at": "2026-12-22T13:48:32+09:00",
+     "url": "https://www.youtube.com/watch?v=KrQW3eo7nRI",
+     "views": 3337,
+     "views_exact_flag": true
+    },
+    {
+     "video_id": "opXHVKlryV8",
+     "title": "“민주당, 소통 말고 무조건 들어라” #뷰리핑 #시국선언 #조희대 #김민석",
+     "parts": [],
+     "badges": [],
+     "format": "쇼츠",
+     "views_list": null,
+     "views_text": null,
+     "views_exact": 2549,
+     "is_live": false,
+     "published_at": "2026-12-22T17:00:22+09:00",
+     "url": "https://www.youtube.com/watch?v=opXHVKlryV8",
+     "views": 2549,
+     "views_exact_flag": true
+    },
+    {
+     "video_id": "9RFTJo6qF_U",
+     "title": "김민석 ‘조희대 탄핵 성장통’ 발언 #뉴스다이브 #대통령지지율 #더불어민주당 #정당지지율",
+     "parts": [],
+     "badges": [],
+     "format": "쇼츠",
+     "views_list": null,
+     "views_text": null,
+     "views_exact": 1882,
+     "is_live": false,
+     "published_at": "2026-12-22T13:48:29+09:00",
+     "url": "https://www.youtube.com/watch?v=9RFTJo6qF_U",
+     "views": 1882,
+     "views_exact_flag": true
+    }
+   ],
+   "unverified": [],
+   "playboard": null,
+   "errors": [
+    "플레이보드 429 제한으로 조회 중단"
+   ]
+  },
+  {
+   "name": "경향TV",
+   "path": "/@thekyunghyangtv",
+   "channel_id": "UCHXvjavEtkPFJCfGlm0wTXw",
+   "subscribers": 623000,
+   "subscribers_text": "구독자 62.3만명",
+   "counts": {
+    "일반": 4,
+    "쇼츠": 4,
+    "라이브": 1
+   },
+   "total": 9,
+   "capped": false,
+   "uploads": [
+    {
+     "video_id": "C8wsJ6crWCo",
+     "title": "대통령이 가까운 장관들부터 질타한 진짜 이유 (261222 화요일 방송) 성치훈 하헌기 박순봉",
+     "parts": [
+      "6.8만",
+      "스트리밍 시간: 15시간 전"
+     ],
+     "badges": [
+      "1:11:14"
+     ],
+     "format": "라이브",
+     "views_list": 68000,
+     "views_text": "6.8만",
+     "url": "https://www.youtube.com/watch?v=C8wsJ6crWCo",
+     "views": 68000,
+     "views_exact_flag": false
+    },
+    {
+     "video_id": "zp_rqZkw5-Q",
+     "title": "최민희 징계로 확인된 친청계의 현실 (261222 화요일 클립) 성치훈 하헌기 박순봉",
+     "parts": [
+      "3.7만",
+      "13시간 전"
+     ],
+     "badges": [
+      "19:56"
+     ],
+     "format": "일반",
+     "views_list": 37000,
+     "views_text": "3.7만",
+     "url": "https://www.youtube.com/watch?v=zp_rqZkw5-Q",
+     "views": 37000,
+     "views_exact_flag": false
+    },
+    {
+     "video_id": "p7gMrEr_EcM",
+     "title": "최민희 징계에서 확인한 친청계 인기 (feat.박순봉)",
+     "parts": [],
+     "badges": [],
+     "format": "쇼츠",
+     "views_list": null,
+     "views_text": null,
+     "views_exact": 22572,
+     "is_live": false,
+     "published_at": "2026-12-22T19:30:24+09:00",
+     "url": "https://www.youtube.com/watch?v=p7gMrEr_EcM",
+     "views": 22572,
+     "views_exact_flag": true
+    },
+    {
+     "video_id": "mw1XV-Wpj1k",
+     "title": "가까운 사람부터 질책한 대통령",
+     "parts": [],
+     "badges": [],
+     "format": "쇼츠",
+     "views_list": null,
+     "views_text": null,
+     "views_exact": 15162,
+     "is_live": false,
+     "published_at": "2026-12-22T22:30:01+09:00",
+     "url": "https://www.youtube.com/watch?v=mw1XV-Wpj1k",
+     "views": 15162,
+     "views_exact_flag": true
+    },
+    {
+     "video_id": "0U3jzXekGp8",
+     "title": "대학생 집회에서 광우병 촛불집회 오버랩(feat. 성치훈)",
+     "parts": [],
+     "badges": [],
+     "format": "쇼츠",
+     "views_list": null,
+     "views_text": null,
+     "views_exact": 11021,
+     "is_live": false,
+     "published_at": "2026-12-22T20:30:39+09:00",
+     "url": "https://www.youtube.com/watch?v=0U3jzXekGp8",
+     "views": 11021,
+     "views_exact_flag": true
+    },
+    {
+     "video_id": "vu3nGopOLFI",
+     "title": "한국은행 이전, 대통령이 자신 있는 주제",
+     "parts": [],
+     "badges": [],
+     "format": "쇼츠",
+     "views_list": null,
+     "views_text": null,
+     "views_exact": 9037,
+     "is_live": false,
+     "published_at": "2026-12-22T21:30:36+09:00",
+     "url": "https://www.youtube.com/watch?v=vu3nGopOLFI",
+     "views": 9037,
+     "views_exact_flag": true
+    },
+    {
+     "video_id": "yiDBhM9ZZU4",
+     "title": "\"한국은행 이전은 대통령이 자신있는 주제! 경기도지사 때 이미 성공해봤어\"  *박순봉 취재썰* (261222 화요일 클립) 성치훈 하헌기 박순봉",
+     "parts": [
+      "7.2천",
+      "10시간 전"
+     ],
+     "badges": [
+      "22:38"
+     ],
+     "format": "일반",
+     "views_list": 7200,
+     "views_text": "7.2천",
+     "url": "https://www.youtube.com/watch?v=yiDBhM9ZZU4",
+     "views": 7200,
+     "views_exact_flag": false
+    },
+    {
+     "video_id": "nrh0OEiAZl0",
+     "title": "여당의 '계염 때 회의록' 요구에 '직권 남용'이라며 맞선 법원행정처장 (261222 화요일 클립) 성치훈 하헌기 박순봉",
+     "parts": [
+      "6.9천",
+      "11시간 전"
+     ],
+     "badges": [
+      "10:57"
+     ],
+     "format": "일반",
+     "views_list": 6900,
+     "views_text": "6.9천",
+     "url": "https://www.youtube.com/watch?v=nrh0OEiAZl0",
+     "views": 6900,
+     "views_exact_flag": false
+    },
+    {
+     "video_id": "lNp-N5m2t7c",
+     "title": "대학생 만나겠다는 김민석 \"광우병 촛불집회를 반면교사로 삼아야\" 성치훈의 직격 (261222 화요일 클립) 성치훈 하헌기 박순봉",
+     "parts": [
+      "3.8천",
+      "12시간 전"
+     ],
+     "badges": [
+      "13:33"
+     ],
+     "format": "일반",
+     "views_list": 3800,
+     "views_text": "3.8천",
+     "url": "https://www.youtube.com/watch?v=lNp-N5m2t7c",
+     "views": 3800,
+     "views_exact_flag": false
+    }
+   ],
+   "unverified": [],
+   "playboard": null,
+   "errors": [
+    "플레이보드 429 제한으로 조회 중단"
+   ]
+  },
+  {
+   "name": "한국일보",
+   "path": "/@thehankookilbo",
+   "channel_id": "UC1aS5CRRDrN6CmR2VcpmetA",
+   "subscribers": 471000,
+   "subscribers_text": "구독자 47.1만명",
+   "counts": {
+    "일반": 3,
+    "쇼츠": 7,
+    "라이브": 1
+   },
+   "total": 11,
+   "capped": false,
+   "uploads": [
+    {
+     "video_id": "bFSVfLhNHjQ",
+     "title": "[이슈전파사 LIVE] 최민희 징계 확정, 울먹인 정청래 / 청와대 신년 기자회견 검토 / 김남희 이언주 ‘조희대 탄핵’ 공개 반성 / 반사 이익 못 얻는 국힘I 261222(화)",
+     "parts": [
+      "7.1만",
+      "스트리밍 시간: 16시간 전"
+     ],
+     "badges": [
+      "1:21:06"
+     ],
+     "format": "라이브",
+     "views_list": 71000,
+     "views_text": "7.1만",
+     "url": "https://www.youtube.com/watch?v=bFSVfLhNHjQ",
+     "views": 71000,
+     "views_exact_flag": false
+    },
+    {
+     "video_id": "_z1WgqDsMWg",
+     "title": "눈치 살피며 본회의 첫 참석한 한준호, 연단 오르자마자 국힘 집중포화에...",
+     "parts": [],
+     "badges": [],
+     "format": "쇼츠",
+     "views_list": null,
+     "views_text": null,
+     "views_exact": 67212,
+     "is_live": false,
+     "published_at": "2026-12-22T22:00:31+09:00",
+     "url": "https://www.youtube.com/watch?v=_z1WgqDsMWg",
+     "views": 67212,
+     "views_exact_flag": true
+    },
+    {
+     "video_id": "Lj1nHFBafig",
+     "title": "\"98%가 반대\" 들불처럼 번지는 대학가 탄핵 규탄... 민주당 출구는? ㅣ 이슈전파사 12월 22일 방송(서용주 정옥임 이석현 오윤혜)",
+     "parts": [
+      "3.7만",
+      "14시간 전"
+     ],
+     "badges": [
+      "36:02"
+     ],
+     "format": "일반",
+     "views_list": 37000,
+     "views_text": "3.7만",
+     "url": "https://www.youtube.com/watch?v=Lj1nHFBafig",
+     "views": 37000,
+     "views_exact_flag": false
+    },
+    {
+     "video_id": "C1Xa_PiMKr4",
+     "title": "“붕어빵 받으러 왔겠나” 밤샘 학생총회 뜨겁게 달군 자유 발언 모음",
+     "parts": [
+      "2.1만",
+      "11시간 전"
+     ],
+     "badges": [
+      "4:06"
+     ],
+     "format": "일반",
+     "views_list": 21000,
+     "views_text": "2.1만",
+     "url": "https://www.youtube.com/watch?v=C1Xa_PiMKr4",
+     "views": 21000,
+     "views_exact_flag": false
+    },
+    {
+     "video_id": "FAlSogb45Jc",
+     "title": "대학생 시국선언에 대해 기성세대의 아쉬웠던 태도",
+     "parts": [],
+     "badges": [],
+     "format": "쇼츠",
+     "views_list": null,
+     "views_text": null,
+     "views_exact": 16148,
+     "is_live": false,
+     "published_at": "2026-12-22T19:45:07+09:00",
+     "url": "https://www.youtube.com/watch?v=FAlSogb45Jc",
+     "views": 16148,
+     "views_exact_flag": true
+    },
+    {
+     "video_id": "3mRPipXLm-M",
+     "title": "\"국민 위한 눈물은 0.1g도 없다\" 최민희 징계에 울컥한 정청래 향한 일침 ㅣ 이슈전파사 12월 22일 방송(서용주 정옥임 이석현 오윤혜)",
+     "parts": [
+      "1.4만",
+      "11시간 전"
+     ],
+     "badges": [
+      "12:18"
+     ],
+     "format": "일반",
+     "views_list": 14000,
+     "views_text": "1.4만",
+     "url": "https://www.youtube.com/watch?v=3mRPipXLm-M",
+     "views": 14000,
+     "views_exact_flag": false
+    },
+    {
+     "video_id": "dJV6XXczuIU",
+     "title": "“시국선언? 흐지부지 끝날 일 아녜요” 민주당에 직언하는 정옥임",
+     "parts": [],
+     "badges": [],
+     "format": "쇼츠",
+     "views_list": null,
+     "views_text": null,
+     "views_exact": 7468,
+     "is_live": false,
+     "published_at": "2026-12-22T19:15:18+09:00",
+     "url": "https://www.youtube.com/watch?v=dJV6XXczuIU",
+     "views": 7468,
+     "views_exact_flag": true
+    },
+    {
+     "video_id": "GNsBUoxqrqo",
+     "title": "김태규 이름만 나오면 화가 올라오는 정옥임",
+     "parts": [],
+     "badges": [],
+     "format": "쇼츠",
+     "views_list": null,
+     "views_text": null,
+     "views_exact": 7379,
+     "is_live": false,
+     "published_at": "2026-12-22T20:45:13+09:00",
+     "url": "https://www.youtube.com/watch?v=GNsBUoxqrqo",
+     "views": 7379,
+     "views_exact_flag": true
+    },
+    {
+     "video_id": "WomTL6t3-qQ",
+     "title": "김민석의 순간의 선택으로 벌어진 사달…해결책은?",
+     "parts": [],
+     "badges": [],
+     "format": "쇼츠",
+     "views_list": null,
+     "views_text": null,
+     "views_exact": 5485,
+     "is_live": false,
+     "published_at": "2026-12-22T20:15:28+09:00",
+     "url": "https://www.youtube.com/watch?v=WomTL6t3-qQ",
+     "views": 5485,
+     "views_exact_flag": true
+    },
+    {
+     "video_id": "Acm2LqrCaxQ",
+     "title": "일본 학생들 앞에서 ‘욕설 배틀’ 벌인 대한민국 국회",
+     "parts": [],
+     "badges": [],
+     "format": "쇼츠",
+     "views_list": null,
+     "views_text": null,
+     "views_exact": 3650,
+     "is_live": false,
+     "published_at": "2026-12-22T21:30:22+09:00",
+     "url": "https://www.youtube.com/watch?v=Acm2LqrCaxQ",
+     "views": 3650,
+     "views_exact_flag": true
+    },
+    {
+     "video_id": "wpssleUHq5k",
+     "title": "화려한 불빛으로 전하는 희망… 크리스마스 앞두고 아동병원에 모여든 차량들",
+     "parts": [],
+     "badges": [],
+     "format": "쇼츠",
+     "views_list": null,
+     "views_text": null,
+     "views_exact": 2349,
+     "is_live": false,
+     "published_at": "2026-12-22T20:00:38+09:00",
+     "url": "https://www.youtube.com/watch?v=wpssleUHq5k",
+     "views": 2349,
+     "views_exact_flag": true
+    }
+   ],
+   "unverified": [],
+   "playboard": null,
+   "errors": [
+    "플레이보드 429 제한으로 조회 중단"
+   ]
+  },
+  {
+   "name": "연합뉴스",
+   "path": "/c/yonhap",
+   "channel_id": "UCj3_t5p4L4aFsvdW3uHjnnw",
+   "subscribers": 1130000,
+   "subscribers_text": "구독자 113만명",
+   "counts": {
+    "일반": 7,
+    "쇼츠": 5,
+    "라이브": 0
+   },
+   "total": 12,
+   "capped": false,
+   "uploads": [
+    {
+     "video_id": "nQEymTyfIJ0",
+     "title": "미사일 탐지부터 요격까지…최신예 '다산정약용함' 조기 인도 / 연합뉴스 (Yonhapnews)",
+     "parts": [
+      "14만",
+      "16시간 전"
+     ],
+     "badges": [
+      "2:10"
+     ],
+     "format": "일반",
+     "views_list": 140000,
+     "views_text": "14만",
+     "url": "https://www.youtube.com/watch?v=nQEymTyfIJ0",
+     "views": 145255,
+     "views_exact_flag": true,
+     "views_exact": 145255,
+     "comments": 50
+    },
+    {
+     "video_id": "JJ8JKrAlMGE",
+     "title": "대드론 방공전력 강화…30㎜ 차륜형 대공포 '천호' 3차 양산 / 연합뉴스 (Yonhapnews)",
+     "parts": [
+      "9.6만",
+      "16시간 전"
+     ],
+     "badges": [
+      "2:01"
+     ],
+     "format": "일반",
+     "views_list": 96000,
+     "views_text": "9.6만",
+     "url": "https://www.youtube.com/watch?v=JJ8JKrAlMGE",
+     "views": 96000,
+     "views_exact_flag": false
+    },
+    {
+     "video_id": "tibcYRHico0",
+     "title": "13년 만에 학생총회…대학가 '曺탄핵 규탄' 확산 #shorts",
+     "parts": [],
+     "badges": [],
+     "format": "쇼츠",
+     "views_list": null,
+     "views_text": null,
+     "views_exact": 31292,
+     "is_live": false,
+     "published_at": "2026-12-22T11:27:33+09:00",
+     "url": "https://www.youtube.com/watch?v=tibcYRHico0",
+     "views": 31292,
+     "views_exact_flag": true
+    },
+    {
+     "video_id": "HcDrR_gbPAA",
+     "title": "中 랴오닝 항모전단 2개월여 원양 훈련 후 복귀…\"최장 기록\"/ 연합뉴스 (Yonhapnews)",
+     "parts": [
+      "3.1만",
+      "21시간 전"
+     ],
+     "badges": [
+      "2:34"
+     ],
+     "format": "일반",
+     "views_list": 31000,
+     "views_text": "3.1만",
+     "url": "https://www.youtube.com/watch?v=HcDrR_gbPAA",
+     "views": 31000,
+     "views_exact_flag": false
+    },
+    {
+     "video_id": "7J5muvEosew",
+     "title": "미 해군 MQ-25A 첫 장거리 비행…\"논스톱으로 1천408㎞\" / 연합뉴스 (Yonhapnews)",
+     "parts": [
+      "1.3만",
+      "16시간 전"
+     ],
+     "badges": [
+      "2:00"
+     ],
+     "format": "일반",
+     "views_list": 13000,
+     "views_text": "1.3만",
+     "url": "https://www.youtube.com/watch?v=7J5muvEosew",
+     "views": 13000,
+     "views_exact_flag": false
+    },
+    {
+     "video_id": "ES4cs-tHo0I",
+     "title": "中 랴오닝함 전단 서태평양서 2개월 이상 최장 원양 훈련 #shorts",
+     "parts": [],
+     "badges": [],
+     "format": "쇼츠",
+     "views_list": null,
+     "views_text": null,
+     "views_exact": 9791,
+     "is_live": false,
+     "published_at": "2026-12-22T15:08:11+09:00",
+     "url": "https://www.youtube.com/watch?v=ES4cs-tHo0I",
+     "views": 9791,
+     "views_exact_flag": true
+    },
+    {
+     "video_id": "gu99qeOvk50",
+     "title": "우크라, 크림대교 대규모 공격…러, 철도·에너지시설 타격 맞불 / 연합뉴스 (Yonhapnews)",
+     "parts": [
+      "9.1천",
+      "19시간 전"
+     ],
+     "badges": [
+      "3:57"
+     ],
+     "format": "일반",
+     "views_list": 9100,
+     "views_text": "9.1천",
+     "url": "https://www.youtube.com/watch?v=gu99qeOvk50",
+     "views": 9100,
+     "views_exact_flag": false
+    },
+    {
+     "video_id": "Ynvvwu0uHuM",
+     "title": "세종대왕함보다 강해졌다…'다산정약용함' 조기 인도 #shorts",
+     "parts": [],
+     "badges": [],
+     "format": "쇼츠",
+     "views_list": null,
+     "views_text": null,
+     "views_exact": 6841,
+     "is_live": false,
+     "published_at": "2026-12-22T16:39:18+09:00",
+     "url": "https://www.youtube.com/watch?v=Ynvvwu0uHuM",
+     "views": 6841,
+     "views_exact_flag": true
+    },
+    {
+     "video_id": "kzJnj-kMwX0",
+     "title": "중대·부산대·연대도 曺탄핵소추 규탄…전국 대학 공동행동 / 연합뉴스 (Yonhapnews)",
+     "parts": [
+      "5.7천",
+      "21시간 전"
+     ],
+     "badges": [
+      "3:03"
+     ],
+     "format": "일반",
+     "views_list": 5700,
+     "views_text": "5.7천",
+     "url": "https://www.youtube.com/watch?v=kzJnj-kMwX0",
+     "views": 5700,
+     "views_exact_flag": false
+    },
+    {
+     "video_id": "qoh2deBv0gI",
+     "title": "美 MQ-25A 1천408㎞ 첫 장거리 비행 완료 #shorts",
+     "parts": [],
+     "badges": [],
+     "format": "쇼츠",
+     "views_list": null,
+     "views_text": null,
+     "views_exact": 5491,
+     "is_live": false,
+     "published_at": "2026-12-22T17:15:53+09:00",
+     "url": "https://www.youtube.com/watch?v=qoh2deBv0gI",
+     "views": 5491,
+     "views_exact_flag": true
+    },
+    {
+     "video_id": "d9dayJN-g54",
+     "title": "머스크, 美아동에 스페이스X 2주씩 선물…트럼프 \"위대한 인물\" / 연합뉴스 (Yonhapnews)",
+     "parts": [
+      "2.5천",
+      "17시간 전"
+     ],
+     "badges": [
+      "2:02"
+     ],
+     "format": "일반",
+     "views_list": 2500,
+     "views_text": "2.5천",
+     "url": "https://www.youtube.com/watch?v=d9dayJN-g54",
+     "views": 2500,
+     "views_exact_flag": false
+    },
+    {
+     "video_id": "PZSVIT1xeKg",
+     "title": "플라밍고로 크림대교 쾅!…성탄 휴전 앞 공방 격화 #shorts",
+     "parts": [],
+     "badges": [],
+     "format": "쇼츠",
+     "views_list": null,
+     "views_text": null,
+     "views_exact": 484,
+     "is_live": false,
+     "published_at": "2026-12-22T14:49:33+09:00",
+     "url": "https://www.youtube.com/watch?v=PZSVIT1xeKg",
+     "views": 484,
+     "views_exact_flag": true
+    }
+   ],
+   "unverified": [],
+   "playboard": null,
+   "errors": [
+    "플레이보드 429 제한으로 조회 중단"
+   ]
+  }
+ ],
+ "top_overall": [
+  {
+   "channel": "오마이TV",
+   "video_id": "6AFs5yQwQA4",
+   "title": "[현장] \"내려와 XX야!\" \"XX야??\" 곽규택 욕설에 역대급 폭발한 한병도",
+   "format": "일반",
+   "views": 267222,
+   "views_exact_flag": true,
+   "comments": 1171,
+   "url": "https://www.youtube.com/watch?v=6AFs5yQwQA4",
+   "published_at": null
+  },
+  {
+   "channel": "한겨레TV",
+   "video_id": "ZLkSJ21WVBI",
+   "title": "한미 정상회담 ‘홀대’ 내막?! #뉴스다이브 #한미정상회담 #트럼프 #이재명대통령",
+   "format": "쇼츠",
+   "views": 206333,
+   "views_exact_flag": true,
+   "comments": 86,
+   "url": "https://www.youtube.com/watch?v=ZLkSJ21WVBI",
+   "published_at": "2026-12-22T13:48:38+09:00"
+  },
+  {
+   "channel": "조선일보",
+   "video_id": "vU-4So8uYCw",
+   "title": "대학가 연쇄 '조희대 탄핵 반대 규탄 결의'에 거리 민심도 요동친다...\"현장 민심 진짜 뜨겁습니다\" [흑백여의도]",
+   "format": "일반",
+   "views": 159327,
+   "views_exact_flag": true,
+   "comments": 163,
+   "url": "https://www.youtube.com/watch?v=vU-4So8uYCw",
+   "published_at": null
+  },
+  {
+   "channel": "조선일보",
+   "video_id": "E5_uKP2xHP4",
+   "title": "[🔴LIVE]  박지원 \"李, 너무 멀리나가\"...李는 '레임덕' 전전긍긍 | 오늘 서울대·이대 총회 | \"민주당, 학생들로부터 아무것도 못 배워\" [흑백여의도]",
+   "format": "라이브",
+   "views": 152322,
+   "views_exact_flag": true,
+   "comments": 61,
+   "url": "https://www.youtube.com/watch?v=E5_uKP2xHP4",
+   "published_at": null
+  },
+  {
+   "channel": "연합뉴스",
+   "video_id": "nQEymTyfIJ0",
+   "title": "미사일 탐지부터 요격까지…최신예 '다산정약용함' 조기 인도 / 연합뉴스 (Yonhapnews)",
+   "format": "일반",
+   "views": 145255,
+   "views_exact_flag": true,
+   "comments": 50,
+   "url": "https://www.youtube.com/watch?v=nQEymTyfIJ0",
+   "published_at": null
+  },
+  {
+   "channel": "조선일보",
+   "video_id": "zAAAGmFsvG0",
+   "title": "대학가 '탄핵 반대' 여론 쎄지자 '각종 방해공작' 난무? \"서울대·서강대·이대·전남대, 꼭 참고하세요\" [광쇼]",
+   "format": "일반",
+   "views": 121785,
+   "views_exact_flag": true,
+   "comments": 108,
+   "url": "https://www.youtube.com/watch?v=zAAAGmFsvG0",
+   "published_at": null
+  },
+  {
+   "channel": "오마이TV",
+   "video_id": "txephBkepYE",
+   "title": "[현장] 국힘 항의에 한병도 '역대급 폭발'…아수라장된 국회 본회의장",
+   "format": "일반",
+   "views": 102869,
+   "views_exact_flag": true,
+   "comments": 484,
+   "url": "https://www.youtube.com/watch?v=txephBkepYE",
+   "published_at": null
+  },
+  {
+   "channel": "조선일보",
+   "video_id": "1ciLzgRqmP0",
+   "title": "조희대 측 각하 신청 직전 헌재서 나온 의미심장 해석? 대학생 5천 명 집결 예고까지..민주당 사면초가 [흑백여의도]",
+   "format": "일반",
+   "views": 101843,
+   "views_exact_flag": true,
+   "comments": 48,
+   "url": "https://www.youtube.com/watch?v=1ciLzgRqmP0",
+   "published_at": null
+  },
+  {
+   "channel": "연합뉴스",
+   "video_id": "JJ8JKrAlMGE",
+   "title": "대드론 방공전력 강화…30㎜ 차륜형 대공포 '천호' 3차 양산 / 연합뉴스 (Yonhapnews)",
+   "format": "일반",
+   "views": 96000,
+   "views_exact_flag": false,
+   "comments": null,
+   "url": "https://www.youtube.com/watch?v=JJ8JKrAlMGE",
+   "published_at": null
+  },
+  {
+   "channel": "오마이TV",
+   "video_id": "RWNeogkhW3Q",
+   "title": "[박정호의 핫스팟 12월 22일] 재심 기각 최민희, 당원자격 정지 2년 확정! 정청래 \"불공정해\" 반발 (전현희-신인규-강수영-이경태)",
+   "format": "라이브",
+   "views": 88938,
+   "views_exact_flag": true,
+   "comments": 7,
+   "url": "https://www.youtube.com/watch?v=RWNeogkhW3Q",
+   "published_at": null
+  }
+ ],
+ "comment_checked": [
+  {
+   "channel": "오마이TV",
+   "video_id": "5UkNOykU69I",
+   "title": "한준호 향한 국힘 외침 속 가만히 서있는 배현진 #shorts",
+   "format": "쇼츠",
+   "views": 78497,
+   "comments": 1277,
+   "url": "https://www.youtube.com/watch?v=5UkNOykU69I"
+  },
+  {
+   "channel": "오마이TV",
+   "video_id": "6AFs5yQwQA4",
+   "title": "[현장] \"내려와 XX야!\" \"XX야??\" 곽규택 욕설에 역대급 폭발한 한병도",
+   "format": "일반",
+   "views": 267222,
+   "comments": 1171,
+   "url": "https://www.youtube.com/watch?v=6AFs5yQwQA4"
+  },
+  {
+   "channel": "오마이TV",
+   "video_id": "oIXiEBWDsWs",
+   "title": "\"그만 짖어!\" 김태규 고성 제압한 최혁진 #shorts",
+   "format": "쇼츠",
+   "views": 71279,
+   "comments": 503,
+   "url": "https://www.youtube.com/watch?v=oIXiEBWDsWs"
+  },
+  {
+   "channel": "오마이TV",
+   "video_id": "txephBkepYE",
+   "title": "[현장] 국힘 항의에 한병도 '역대급 폭발'…아수라장된 국회 본회의장",
+   "format": "일반",
+   "views": 102869,
+   "comments": 484,
+   "url": "https://www.youtube.com/watch?v=txephBkepYE"
+  },
+  {
+   "channel": "오마이TV",
+   "video_id": "6UyoD1t6FtI",
+   "title": "대학생 국회 행진 전날, 민주당이 보낸 긴급 공지",
+   "format": "일반",
+   "views": 36954,
+   "comments": 247,
+   "url": "https://www.youtube.com/watch?v=6UyoD1t6FtI"
+  },
+  {
+   "channel": "오마이TV",
+   "video_id": "NejD2XDTjoI",
+   "title": "\"내려와 XX야!\" 곽규택 욕설에 폭발한 한병도 #shorts",
+   "format": "쇼츠",
+   "views": 22937,
+   "comments": 245,
+   "url": "https://www.youtube.com/watch?v=NejD2XDTjoI"
+  },
+  {
+   "channel": "오마이TV",
+   "video_id": "2Oq7WFqYbiI",
+   "title": "[쏙쏙뉴스] 13년 만에 열린 중앙대 학생총회... '조희대 탄핵소추' 규탄 결의",
+   "format": "쇼츠",
+   "views": 14257,
+   "comments": 203,
+   "url": "https://www.youtube.com/watch?v=2Oq7WFqYbiI"
+  },
+  {
+   "channel": "조선일보",
+   "video_id": "vU-4So8uYCw",
+   "title": "대학가 연쇄 '조희대 탄핵 반대 규탄 결의'에 거리 민심도 요동친다...\"현장 민심 진짜 뜨겁습니다\" [흑백여의도]",
+   "format": "일반",
+   "views": 159327,
+   "comments": 163,
+   "url": "https://www.youtube.com/watch?v=vU-4So8uYCw"
+  },
+  {
+   "channel": "오마이TV",
+   "video_id": "IZ3kF71zI3Y",
+   "title": "[현장] '본회의 첫 출석' 한준호 신임 장관…쌍따봉 받은 '전임' 윤호중",
+   "format": "일반",
+   "views": 44018,
+   "comments": 114,
+   "url": "https://www.youtube.com/watch?v=IZ3kF71zI3Y"
+  },
+  {
+   "channel": "오마이TV",
+   "video_id": "nP7s350fy7I",
+   "title": "[현장] 이재명 대통령 대면 전, 국무회의장서 포착된 한준호 포함 장관들 모습은",
+   "format": "일반",
+   "views": 36588,
+   "comments": 110,
+   "url": "https://www.youtube.com/watch?v=nP7s350fy7I"
+  },
+  {
+   "channel": "조선일보",
+   "video_id": "zAAAGmFsvG0",
+   "title": "대학가 '탄핵 반대' 여론 쎄지자 '각종 방해공작' 난무? \"서울대·서강대·이대·전남대, 꼭 참고하세요\" [광쇼]",
+   "format": "일반",
+   "views": 121785,
+   "comments": 108,
+   "url": "https://www.youtube.com/watch?v=zAAAGmFsvG0"
+  },
+  {
+   "channel": "한겨레TV",
+   "video_id": "ZLkSJ21WVBI",
+   "title": "한미 정상회담 ‘홀대’ 내막?! #뉴스다이브 #한미정상회담 #트럼프 #이재명대통령",
+   "format": "쇼츠",
+   "views": 206333,
+   "comments": 86,
+   "url": "https://www.youtube.com/watch?v=ZLkSJ21WVBI"
+  },
+  {
+   "channel": "조선일보",
+   "video_id": "E5_uKP2xHP4",
+   "title": "[🔴LIVE]  박지원 \"李, 너무 멀리나가\"...李는 '레임덕' 전전긍긍 | 오늘 서울대·이대 총회 | \"민주당, 학생들로부터 아무것도 못 배워\" [흑백여의도]",
+   "format": "라이브",
+   "views": 152322,
+   "comments": 61,
+   "url": "https://www.youtube.com/watch?v=E5_uKP2xHP4"
+  },
+  {
+   "channel": "연합뉴스",
+   "video_id": "nQEymTyfIJ0",
+   "title": "미사일 탐지부터 요격까지…최신예 '다산정약용함' 조기 인도 / 연합뉴스 (Yonhapnews)",
+   "format": "일반",
+   "views": 145255,
+   "comments": 50,
+   "url": "https://www.youtube.com/watch?v=nQEymTyfIJ0"
+  },
+  {
+   "channel": "조선일보",
+   "video_id": "1ciLzgRqmP0",
+   "title": "조희대 측 각하 신청 직전 헌재서 나온 의미심장 해석? 대학생 5천 명 집결 예고까지..민주당 사면초가 [흑백여의도]",
+   "format": "일반",
+   "views": 101843,
+   "comments": 48,
+   "url": "https://www.youtube.com/watch?v=1ciLzgRqmP0"
+  },
+  {
+   "channel": "오마이TV",
+   "video_id": "Z6_zHLfooBA",
+   "title": "취임 인사 위해 국회 찾은 강유정 문체부 장관 #shorts",
+   "format": "쇼츠",
+   "views": 34856,
+   "comments": 18,
+   "url": "https://www.youtube.com/watch?v=Z6_zHLfooBA"
+  },
+  {
+   "channel": "오마이TV",
+   "video_id": "RWNeogkhW3Q",
+   "title": "[박정호의 핫스팟 12월 22일] 재심 기각 최민희, 당원자격 정지 2년 확정! 정청래 \"불공정해\" 반발 (전현희-신인규-강수영-이경태)",
+   "format": "라이브",
+   "views": 88938,
+   "comments": 7,
+   "url": "https://www.youtube.com/watch?v=RWNeogkhW3Q"
+  }
+ ]
+}
